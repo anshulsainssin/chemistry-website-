@@ -34,19 +34,14 @@
   <header class="header" role="banner">
     <nav class="nav container" aria-label="Main navigation">
       <a href="#home" class="nav__logo" aria-label="Virtual Chemistry Lab - Home">
-        <img class="nav__logo-icon" src="assets/images/logo.png" alt="" width="40" height="40" decoding="async">
-        <span class="nav__logo-text">Virtual Chemistry Lab</span>
+        <img class="nav__logo-icon" src="assets/images/logo.png" alt="" width="36" height="36" decoding="async" style="flex-shrink: 0;">
+        <span class="nav__logo-text" style="white-space: nowrap;">Virtual Chemistry Lab</span>
       </a>
 
       <ul class="nav__links" id="navLinks" role="list">
         <li><a href="#home" class="nav__link" data-page="home">Home</a></li>
         <li><a href="#explore" class="nav__link" data-page="explore">Explore Chemistry</a></li>
         <li><a href="#app" class="nav__link" data-page="app">Our App</a></li>
-        <li><a href="#boards" class="nav__link" data-page="boards">Education Boards</a></li>
-        <li><a href="#about" class="nav__link" data-page="about">About Us</a></li>
-        <li><a href="#faq" class="nav__link" data-page="faq">FAQs</a></li>
-        <li><a href="#feedback" class="nav__link" data-page="feedback">Feedback</a></li>
-        <li><a href="#contact" class="nav__link" data-page="contact">Contact</a></li>
       </ul>
 
       <div class="nav__actions">
@@ -102,20 +97,20 @@
           </div>
           <div class="hero__stats">
             <div class="stat">
-              <span class="stat__number" data-count="100">0</span>
+              <span class="stat__number">120+</span>
               <span class="stat__label">Reactions</span>
             </div>
             <div class="stat">
-              <span class="stat__number" data-count="9">0</span>
+              <span class="stat__number">9</span>
               <span class="stat__label">Boards</span>
             </div>
             <div class="stat">
-              <span class="stat__number" data-count="4">0</span>
+              <span class="stat__number">4</span>
               <span class="stat__label">Classes (9-12)</span>
             </div>
             <div class="stat">
-              <span class="stat__number" data-count="100">0</span>
-              <span class="stat__label">% Free</span>
+              <span class="stat__number">100%</span>
+              <span class="stat__label">Free</span>
             </div>
           </div>
         </div>
@@ -123,10 +118,30 @@
           <div class="hero__device">
             <div class="hero__device-frame">
               <div class="hero__device-screen" id="heroScreen">
-                <div class="hero__demo-placeholder">
-                  <img class="hero__logo" src="assets/images/logo.png" alt="" width="160" height="160" decoding="async">
-                  <p class="hero__logo-text">Virtual Chemistry Lab</p>
-                  <span class="hero__logo-sub">Making Practical Chemistry Learning Accessible</span>
+                <div class="hero__demo-placeholder" style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: var(--space-4); padding: var(--space-6);">
+                  <div style="display: flex; gap: var(--space-3); flex-wrap: wrap; justify-content: center;">
+                    <div class="hero__feature-chip" style="background: var(--color-primary-soft); color: var(--color-primary); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 500; display: flex; align-items: center; gap: var(--space-2);">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+                      120+ Verified Reactions
+                    </div>
+                    <div class="hero__feature-chip" style="background: var(--color-accent-soft); color: var(--color-accent); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 500; display: flex; align-items: center; gap: var(--space-2);">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                      Real-time Explorer
+                    </div>
+                    <div class="hero__feature-chip" style="background: var(--color-cyan-soft); color: var(--color-cyan); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 500; display: flex; align-items: center; gap: var(--space-2);">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+                      CBSE, ICSE, State Boards
+                    </div>
+                    <div class="hero__feature-chip" style="background: var(--color-warning-soft); color: var(--color-warning); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 500; display: flex; align-items: center; gap: var(--space-2);">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                      Offline Android App
+                    </div>
+                  </div>
+                  <div style="text-align: center; margin-top: var(--space-4);">
+                    <img class="hero__logo" src="assets/images/logo.png" alt="" width="140" height="140" decoding="async" style="filter: drop-shadow(0 8px 24px rgba(30,58,138,0.2));">
+                    <p class="hero__logo-text" style="margin-top: var(--space-3);">Virtual Chemistry Lab</p>
+                    <span class="hero__logo-sub">Making Practical Chemistry Learning Accessible</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1531,7 +1546,7 @@
               </div>
             `).join('');
 
-            // Drag and drop
+            // Drag and drop + Click/Tap support
             document.querySelectorAll('#previewChemicalList .chemical-item').forEach(item => {
               item.addEventListener('dragstart', e => {
                 e.dataTransfer.setData('text/plain', e.currentTarget.dataset.chemicalId);
@@ -1540,6 +1555,17 @@
               item.addEventListener('dragend', e => {
                 e.currentTarget.style.opacity = '1';
               });
+              // Click/tap support for mobile
+              item.addEventListener('click', (e) => {
+                if (e.currentTarget.style.opacity === '0.5') return; // Prevent during drag
+                addChemical(e.currentTarget.dataset.chemicalId);
+              });
+              item.addEventListener('touchend', (e) => {
+                if (e.currentTarget.style.opacity === '0.5') return;
+                e.currentTarget.classList.add('tap-active');
+                setTimeout(() => e.currentTarget.classList.remove('tap-active'), 150);
+                addChemical(e.currentTarget.dataset.chemicalId);
+              }, { passive: true });
             });
 
             ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {

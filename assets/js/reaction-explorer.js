@@ -126,7 +126,27 @@
     document.querySelectorAll('.chemical-item').forEach(item => {
       item.addEventListener('dragstart', handleDragStart);
       item.addEventListener('dragend', handleDragEnd);
+      // Add click/tap support for mobile
+      item.addEventListener('click', handleChemicalClick);
+      item.addEventListener('touchend', handleChemicalTouch, { passive: true });
     });
+  }
+
+  function handleChemicalClick(e) {
+    // Prevent click during drag
+    if (e.currentTarget.classList.contains('dragging')) return;
+    const chemId = e.currentTarget.dataset.chemicalId;
+    addChemicalToBeaker(chemId);
+  }
+
+  function handleChemicalTouch(e) {
+    // Prevent touch during drag
+    if (e.currentTarget.classList.contains('dragging')) return;
+    const chemId = e.currentTarget.dataset.chemicalId;
+    // Add visual feedback
+    e.currentTarget.classList.add('tap-active');
+    setTimeout(() => e.currentTarget.classList.remove('tap-active'), 150);
+    addChemicalToBeaker(chemId);
   }
 
   function handleDragStart(e) {
