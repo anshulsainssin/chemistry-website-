@@ -17,6 +17,7 @@
   <title>Virtual Chemistry Lab - Making Chemistry Practical, Interactive & Accessible</title>
   <link rel="preload" href="assets/css/main.css" as="style">
   <link rel="preload" href="assets/js/main.js" as="script">
+  <link rel="preload" href="assets/js/reaction-explorer.js" as="script">
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +25,7 @@
   <link rel="icon" type="image/png" href="assets/images/logo.png">
   <link rel="apple-touch-icon" href="assets/images/logo.png">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#117A72">
+  <meta name="theme-color" content="#0D9488">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -32,20 +33,20 @@
   <!-- Header -->
   <header class="header" role="banner">
     <nav class="nav container" aria-label="Main navigation">
-      <a href="index.html" class="nav__logo" aria-label="Virtual Chemistry Lab - Home">
-        <img class="nav__logo-icon" src="assets/images/logo.png" alt="" width="36" height="36" decoding="async">
+      <a href="#home" class="nav__logo" aria-label="Virtual Chemistry Lab - Home">
+        <img class="nav__logo-icon" src="assets/images/logo.png" alt="" width="40" height="40" decoding="async">
         <span class="nav__logo-text">Virtual Chemistry Lab</span>
       </a>
 
       <ul class="nav__links" id="navLinks" role="list">
-        <li><a href="index.html" class="nav__link nav__link--active" data-page="home" aria-current="page">Home</a></li>
-        <li><a href="explore.html" class="nav__link" data-page="explore">Explore Chemistry</a></li>
-        <li><a href="app.html" class="nav__link" data-page="app">Our App</a></li>
-        <li><a href="boards.html" class="nav__link" data-page="boards">Education Boards</a></li>
-        <li><a href="about.html" class="nav__link" data-page="about">About Us</a></li>
-        <li><a href="faq.html" class="nav__link" data-page="faq">FAQs</a></li>
-        <li><a href="feedback.html" class="nav__link" data-page="feedback">Feedback</a></li>
-        <li><a href="contact.html" class="nav__link" data-page="contact">Contact</a></li>
+        <li><a href="#home" class="nav__link" data-page="home">Home</a></li>
+        <li><a href="#explore" class="nav__link" data-page="explore">Explore Chemistry</a></li>
+        <li><a href="#app" class="nav__link" data-page="app">Our App</a></li>
+        <li><a href="#boards" class="nav__link" data-page="boards">Education Boards</a></li>
+        <li><a href="#about" class="nav__link" data-page="about">About Us</a></li>
+        <li><a href="#faq" class="nav__link" data-page="faq">FAQs</a></li>
+        <li><a href="#feedback" class="nav__link" data-page="feedback">Feedback</a></li>
+        <li><a href="#contact" class="nav__link" data-page="contact">Contact</a></li>
       </ul>
 
       <div class="nav__actions">
@@ -69,13 +70,12 @@
   </header>
 
   <main id="main-content" role="main">
-    <!-- Hero Section -->
-    <section class="hero" aria-labelledby="hero-title">
+    <!-- ========================================
+         HERO SECTION
+         ======================================== -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
       <div class="hero__bg" aria-hidden="true">
         <div class="hero__particles" id="heroParticles"></div>
-        <svg class="hero__wave" viewBox="0 0 1440 320" fill="none" aria-hidden="true">
-          <path fill="currentColor" opacity="0.1" d="M0,192L40,197.3C80,203,160,213,240,218.7C320,224,400,224,480,218.7C560,213,640,203,720,197.3C800,192,880,192,960,197.3C1040,203,1120,213,1200,218.7C1280,224,1360,224,1400,224L1440,224L1440,320L1400,320C1360,320,1280,320,1200,320C1120,320,1040,320,960,320C880,320,800,320,720,320C640,320,560,320,480,320C400,320,320,320,240,320C160,320,80,320,40,320L0,320Z"/>
-        </svg>
       </div>
       <div class="container hero__content">
         <div class="hero__text">
@@ -86,14 +86,14 @@
           </h1>
           <p class="hero__description">Explore chemistry, understand reactions and discover the world of experiments. Because every student deserves the opportunity to experience practical science.</p>
           <div class="hero__actions">
-            <a href="explore.html" class="btn btn--primary btn--lg">
+            <a href="#explore" class="btn btn--primary btn--lg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="11" cy="11" r="8"/>
                 <path d="M21 21l-4.35-4.35"/>
               </svg>
               Explore Chemistry
             </a>
-            <a href="app.html" class="btn btn--secondary btn--lg">
+            <a href="#app" class="btn btn--secondary btn--lg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
               </svg>
@@ -136,8 +136,10 @@
       </div>
     </section>
 
-    <!-- Mission Section -->
-    <section class="mission section" aria-labelledby="mission-title">
+    <!-- ========================================
+         MISSION SECTION
+         ======================================== -->
+    <section id="mission" class="mission section" aria-labelledby="mission-title">
       <div class="container">
         <header class="section-header">
           <span class="section-header__tag">Our Mission</span>
@@ -185,21 +187,19 @@
             </div>
           </article>
         </div>
-
-        <div class="mission__cta" style="text-align: center; margin-top: var(--space-12);">
-          <a href="about.html" class="btn btn--outline btn--lg">Learn More About Us</a>
-        </div>
       </div>
     </section>
 
-    <!-- Free Platform Banner -->
+    <!-- ========================================
+         FREE PLATFORM BANNER
+         ======================================== -->
     <section class="free-banner" style="background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%); color: var(--color-white); padding: var(--space-12) 0;">
       <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-6);">
         <div>
           <h2 style="color: var(--color-white); margin-bottom: var(--space-2);">100% Free for Students</h2>
           <p style="color: rgba(255,255,255,0.9); margin-bottom: 0; max-width: 600px;">No subscriptions, no hidden fees, no premium tiers. Every experiment, every reaction, every resource — completely free forever.</p>
         </div>
-        <a href="app.html" class="btn btn--secondary btn--lg" style="border-color: var(--color-white); color: var(--color-white);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">
+        <a href="#app" class="btn btn--secondary btn--lg" style="border-color: var(--color-white); color: var(--color-white);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
           </svg>
@@ -208,8 +208,10 @@
       </div>
     </section>
 
-    <!-- Features Showcase -->
-    <section class="features section" aria-labelledby="features-title">
+    <!-- ========================================
+         FEATURES SHOWCASE
+         ======================================== -->
+    <section id="features" class="features section" aria-labelledby="features-title">
       <div class="container">
         <header class="section-header">
           <span class="section-header__tag">Platform Features</span>
@@ -292,108 +294,219 @@
       </div>
     </section>
 
-    <!-- Reaction Explorer Preview -->
-    <section class="explorer-preview section" style="background: var(--color-50);" aria-labelledby="explorer-preview-title">
+    <!-- ========================================
+         CHEMISTRY REACTION EXPLORER (FULL)
+         ======================================== -->
+    <section id="explore" class="explorer section" style="padding-top: var(--space-12);" aria-labelledby="explorer-title">
       <div class="container">
         <header class="section-header">
-          <span class="section-header__tag">Interactive Showcase</span>
-          <h2 class="section-header__title" id="explorer-preview-title">Chemistry Reaction Explorer</h2>
-          <p class="section-header__description">Try our interactive reaction explorer right here — drag chemicals into the beaker and see what happens!</p>
+          <span class="section-header__tag">Interactive Tool</span>
+          <h2 class="section-header__title" id="explorer-title">Chemistry Reaction Explorer</h2>
+          <p class="section-header__description">Safely explore chemical combinations. Select chemicals from the shelf, drag them into the beaker, and discover reactions with balanced equations, observations, and safety guidance.</p>
         </header>
 
-        <div class="explorer-preview__layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: start;">
-          <div class="explorer-preview__sidebar">
-            <div class="card" style="padding: var(--space-6);">
-              <h3 style="margin-bottom: var(--space-4);">Try It Now</h3>
-              <p style="color: var(--color-600); margin-bottom: var(--space-6); font-size: var(--text-sm);">Select chemicals from the list and drag them into the beaker on the right.</p>
-              <div id="previewChemicalList" style="display: flex; flex-direction: column; gap: var(--space-2); max-height: 300px; overflow-y: auto;"></div>
+        <!-- Safety Notice -->
+        <div class="monkey-safety" style="max-width: 900px; margin: 0 auto var(--space-8);">
+          <div class="monkey-safety__card">
+            <img class="monkey-safety__avatar" src="assets/images/monkey-mascot.svg" alt="Dr. Bandar - Your Safety Assistant" width="80" height="80">
+            <div class="monkey-safety__content">
+              <h3 class="monkey-safety__title">Safety First with Dr. Bandar</h3>
+              <p class="monkey-safety__message" id="mainSafetyMessage">Welcome to the Reaction Explorer! Select chemicals from the left panel and drag them into the beaker. I'll provide safety guidance for every combination. Remember: this is a learning tool — never perform chemical experiments without proper supervision, equipment, and training.</p>
             </div>
-
-            <!-- Monkey Safety Card -->
-            <div class="monkey-safety" style="margin-top: var(--space-6);">
-              <div class="monkey-safety__card">
-                <img class="monkey-safety__avatar" src="assets/images/monkey-mascot.svg" alt="Dr. Bandar - Safety Assistant" width="80" height="80">
-                <div class="monkey-safety__content">
-                  <h4 class="monkey-safety__title">Safety First with Dr. Bandar</h4>
-                  <p class="monkey-safety__message">Welcome! Drag chemicals into the beaker to explore reactions. I'll guide you with safety tips for every combination.</p>
-                </div>
-                <div class="monkey-safety__bubble" style="max-width: 180px;">Hi! I'm Dr. Bandar. Let's explore chemistry safely! 🐒</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="explorer-preview__workspace">
-            <div class="card" style="padding: var(--space-6); min-height: 500px;">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4);">
-                <h3 style="font-size: var(--text-lg);">Virtual Beaker</h3>
-                <button class="btn btn--ghost btn--sm" id="previewResetBtn" aria-label="Clear beaker">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M21 12a9 9 0 1 1-9 9 9.75 9.75 0 0 1 6.74-2.74L21 16"/></svg>
-                </button>
-              </div>
-              <div class="explorer__beaker-wrapper" style="max-width: 300px; margin: 0 auto;">
-                <div class="explorer__drop-zone" id="previewDropZone" style="aspect-ratio: 3/4; min-height: 280px;">
-                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                    <path d="M12 22V12M8 16l4-4 4 4"/>
-                  </svg>
-                  <span>Drop chemical here</span>
-                </div>
-              </div>
-              <div class="explorer__beaker-info" style="margin-top: var(--space-4);">
-                <div class="explorer__beaker-info-item">
-                  <span class="explorer__beaker-info-label">Volume</span>
-                  <span class="explorer__beaker-info-value" id="previewVolume">0 mL</span>
-                </div>
-                <div class="explorer__beaker-info-item">
-                  <span class="explorer__beaker-info-label">Temp</span>
-                  <span class="explorer__beaker-info-value" id="previewTemp">25°C</span>
-                </div>
-                <div class="explorer__beaker-info-item">
-                  <span class="explorer__beaker-info-label">Color</span>
-                  <span class="explorer__beaker-info-value" id="previewColor">Clear</span>
-                </div>
-                <div class="explorer__beaker-info-item">
-                  <span class="explorer__beaker-info-label">pH</span>
-                  <span class="explorer__beaker-info-value" id="previewPH">7.0</span>
-                </div>
-              </div>
-              <div class="explorer__actions" style="margin-top: var(--space-6);">
-                <button class="btn btn--secondary" id="previewStirBtn" disabled>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-                  Stir
-                </button>
-                <button class="btn btn--ghost" id="previewHeatBtn" disabled>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2.01-1.16-2.98A15.045 15.045 0 0 0 12 3.83 2.5 2.5 0 0 1 14.5 6.5c0 .65-.2 1.06-.45 1.48A14.982 14.982 0 0 1 19.17 12 2.5 2.5 0 0 1 16.5 14.5c-.36 0-.71-.12-1-.3a14.823 14.823 0 0 1-7-.3c-.29.18-.64.3-1 .3zm8.5 6A15.018 15.018 0 0 1 12 22c-4.14 0-7.48-1.79-9.49-4.5A2.5 2.5 0 0 1 5.5 14.5c.36 0 .71.12 1 .3a14.82 14.82 0 0 0 7 .3c.29-.18.64-.3 1-.3A2.5 2.5 0 0 0 17 14.5c0 2.82 1.45 5.27 3.64 7.5.85.92 2.27 1.03 3.16.2.72-.67 1.03-1.95.4-2.92z"/></svg>
-                  Heat
-                </button>
-              </div>
-              <div id="previewReactionSummary" hidden style="margin-top: var(--space-6); padding: var(--space-4); background: var(--color-success-soft); border-radius: var(--radius-xl); border: 1px solid var(--color-success);">
-                <h4 style="color: var(--color-success); margin-bottom: var(--space-3); display: flex; align-items: center; gap: var(--space-2);">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Reaction Detected!
-                </h4>
-                <div id="previewReactionContent"></div>
-              </div>
-            </div>
+            <div class="monkey-safety__bubble" id="mainSafetyBubble" style="max-width: 220px;">Hi! I'm Dr. Bandar. Let's explore chemistry safely! 🐒</div>
           </div>
         </div>
 
-        <div style="text-align: center; margin-top: var(--space-8);">
-          <a href="explore.html" class="btn btn--primary btn--lg">Open Full Reaction Explorer</a>
+        <!-- Explorer Main Layout -->
+        <div class="explorer__layout">
+          <!-- Sidebar: Chemical Selection -->
+          <aside class="explorer__sidebar" aria-label="Chemical selection">
+            <div class="explorer__panel">
+              <header class="explorer__panel-header">
+                <h2 class="explorer__panel-title">Chemical Shelf</h2>
+              </header>
+              <div class="explorer__search">
+                <label for="chemicalSearch" class="visually-hidden">Search chemicals</label>
+                <input type="search" id="chemicalSearch" class="explorer__search-input" placeholder="Search chemicals..." aria-label="Search chemicals" autocomplete="off">
+                <svg class="explorer__search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                </svg>
+              </div>
+              <div class="explorer__filters">
+                <div class="explorer__filter-group">
+                  <label for="typeFilter">Filter by Type</label>
+                  <select id="typeFilter" class="explorer__filter-select" aria-label="Filter by chemical type">
+                    <option value="all">All Chemicals</option>
+                    <option value="acid">Acids</option>
+                    <option value="base">Bases</option>
+                    <option value="salt">Salts</option>
+                    <option value="metal">Metals</option>
+                    <option value="indicator">Indicators</option>
+                    <option value="organic">Organic Compounds</option>
+                    <option value="other">Other Reagents</option>
+                  </select>
+                </div>
+              </div>
+              <div class="explorer__chemical-list" id="chemicalList" role="listbox" aria-label="Available chemicals">
+                <div class="loading-skeleton" style="height: 60px; margin-bottom: var(--space-2);"></div>
+                <div class="loading-skeleton" style="height: 60px; margin-bottom: var(--space-2);"></div>
+                <div class="loading-skeleton" style="height: 60px; margin-bottom: var(--space-2);"></div>
+              </div>
+            </div>
+
+            <!-- Quick Reaction Guide -->
+            <div class="explorer__panel" style="margin-top: var(--space-6);">
+              <header class="explorer__panel-header">
+                <h2 class="explorer__panel-title">Quick Reaction Guide</h2>
+              </header>
+              <div class="explorer__panel-content" style="padding: var(--space-4);">
+                <div style="display: flex; flex-direction: column; gap: var(--space-3); font-size: var(--text-sm);">
+                  <div style="padding: var(--space-3); background: var(--color-primary-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-primary);">
+                    <strong style="color: var(--color-primary-dark);">Acid + Base</strong> → Neutralization (salt + water)
+                  </div>
+                  <div style="padding: var(--space-3); background: var(--color-secondary-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-secondary);">
+                    <strong style="color: var(--color-secondary-dark);">Acid + Carbonate</strong> → CO₂ gas + salt + water
+                  </div>
+                  <div style="padding: var(--space-3); background: var(--color-accent-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-accent);">
+                    <strong style="color: var(--color-accent-dark);">Acid + Metal</strong> → H₂ gas + salt
+                  </div>
+                  <div style="padding: var(--space-3); background: var(--color-success-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-success);">
+                    <strong style="color: var(--color-success);">Metal + Salt Solution</strong> → Displacement reaction
+                  </div>
+                  <div style="padding: var(--space-3); background: var(--color-warning-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-warning);">
+                    <strong style="color: var(--color-warning);">Peroxide + Catalyst</strong> → O₂ gas (decomposition)
+                  </div>
+                  <div style="padding: var(--space-3); background: var(--color-error-soft); border-radius: var(--radius-lg); border-left: 3px solid var(--color-error);">
+                    <strong style="color: var(--color-error);">Organic Tests</strong> → Starch, reducing sugars, aldehydes
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Workspace -->
+          <div class="explorer__workspace">
+            <!-- Beaker Area -->
+            <div class="card" style="margin-bottom: var(--space-6);">
+              <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-6); padding-bottom: var(--space-4); border-bottom: 1px solid var(--color-200);">
+                <h2 style="font-size: var(--text-xl);">Virtual Beaker</h2>
+                <button class="btn btn--ghost btn--sm" id="resetBtn" aria-label="Clear beaker">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M21 12a9 9 0 1 1-9 9 9.75 9.75 0 0 1 6.74-2.74L21 16"/></svg>
+                  Clear
+                </button>
+              </header>
+              <div class="explorer__beaker-area">
+                <div class="explorer__beaker-wrapper">
+                  <div class="explorer__drop-zone" id="dropZone" aria-label="Drop zone for chemicals">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                      <path d="M12 22V12M8 16l4-4 4 4"/>
+                    </svg>
+                    <span>Drop chemical here</span>
+                  </div>
+                </div>
+                <div class="explorer__beaker-info" id="beakerInfo">
+                  <div class="explorer__beaker-info-item">
+                    <span class="explorer__beaker-info-label">Volume</span>
+                    <span class="explorer__beaker-info-value" id="volumeDisplay">0 mL</span>
+                  </div>
+                  <div class="explorer__beaker-info-item">
+                    <span class="explorer__beaker-info-label">Temperature</span>
+                    <span class="explorer__beaker-info-value" id="tempDisplay">25°C</span>
+                  </div>
+                  <div class="explorer__beaker-info-item">
+                    <span class="explorer__beaker-info-label">Color</span>
+                    <span class="explorer__beaker-info-value" id="colorDisplay">Clear</span>
+                  </div>
+                  <div class="explorer__beaker-info-item">
+                    <span class="explorer__beaker-info-label">pH</span>
+                    <span class="explorer__beaker-info-value" id="phDisplay">7.0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="card" style="padding: var(--space-6);">
+              <div class="explorer__actions" style="justify-content: center;">
+                <button class="btn btn--secondary" id="stirBtn" disabled>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                  Stir Mixture
+                </button>
+                <button class="btn btn--ghost" id="heatBtn" disabled>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2.01-1.16-2.98A15.045 15.045 0 0 0 12 3.83 2.5 2.5 0 0 1 14.5 6.5c0 .65-.2 1.06-.45 1.48A14.982 14.982 0 0 1 19.17 12 2.5 2.5 0 0 1 16.5 14.5c-.36 0-.71-.12-1-.3a14.823 14.823 0 0 1-7-.3c-.29.18-.64.3-1 .3zm8.5 6A15.018 15.018 0 0 1 12 22c-4.14 0-7.48-1.79-9.49-4.5A2.5 2.5 0 0 1 5.5 14.5c.36 0 .71.12 1 .3a14.82 14.82 0 0 0 7 .3c.29-.18-.64-.3 1-.3A2.5 2.5 0 0 0 17 14.5c0 2.82 1.45 5.27 3.64 7.5.85.92 2.27 1.03 3.16.2.72-.67 1.03-1.95.4-2.92z"/></svg>
+                  Heat
+                </button>
+                <button class="btn btn--ghost" id="coolBtn" disabled>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/><path d="M16 8h-4a4 4 0 0 0 0 8h4"/></svg>
+                  Cool
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Panel: Observations & Reaction Summary -->
+          <aside class="explorer__panel" style="position: sticky; top: calc(var(--header-height) + var(--space-6)); height: fit-content; max-height: calc(100vh - var(--header-height) - var(--space-12)); overflow-y: auto;" aria-label="Observations and reaction details">
+            <header class="explorer__panel-header">
+              <h2 class="explorer__panel-title">Observations & Analysis</h2>
+            </header>
+            <div class="explorer__panel-content" id="observationContent">
+              <div class="explorer__placeholder">
+                <svg class="explorer__placeholder-icon" viewBox="0 0 60 60" aria-hidden="true">
+                  <circle cx="30" cy="30" r="25" fill="none" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                  <path d="M30 15v20l15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+                <p class="explorer__placeholder-text">Add chemicals to the beaker</p>
+                <p class="explorer__placeholder-hint">Select 2-3 chemicals from the shelf and drag them into the beaker to see reactions</p>
+              </div>
+            </div>
+
+            <!-- Reaction Summary (shown when reaction detected) -->
+            <div class="explorer__reaction-summary" id="reactionSummary" hidden>
+              <h3 class="explorer__summary-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Reaction Detected!
+              </h3>
+              <div class="explorer__summary-content" id="reactionSummaryContent"></div>
+            </div>
+
+            <!-- Beaker Contents -->
+            <div class="explorer__contents" id="beakerContents">
+              <h3 class="explorer__contents-title">In the Beaker</h3>
+              <ul class="explorer__contents-list" id="contentsList">
+                <li class="explorer__contents-empty" style="color: var(--color-400); text-align: center; padding: var(--space-4);">Beaker is empty</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Disclaimer -->
+        <div style="max-width: 900px; margin: var(--space-12) auto 0; padding: var(--space-6); background: var(--color-50); border-radius: var(--radius-2xl); border: 1px solid var(--color-200);">
+          <h3 style="margin-bottom: var(--space-4); display: flex; align-items: center; gap: var(--space-2);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Important Safety Notice</h3>
+          <ul style="color: var(--color-600); line-height: var(--leading-relaxed); padding-left: var(--space-6);">
+            <li>This Reaction Explorer is an <strong>educational simulation tool</strong> only. It does not replace real laboratory experience.</li>
+            <li><strong>Never attempt</strong> any chemical experiment shown here without proper lab facilities, safety equipment (goggles, gloves, lab coat, fume hood), qualified instructor supervision, and institutional approval.</li>
+            <li>Chemical reactions can produce heat, toxic gases, corrosive substances, and explosions. The safety warnings shown are <strong>not exhaustive</strong>.</li>
+            <li>Always consult Safety Data Sheets (SDS) and follow institutional laboratory protocols before handling any chemicals.</li>
+            <li>Virtual Chemistry Lab assumes no liability for misuse of this educational tool.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- App Showcase Preview -->
-    <section class="app-preview section" aria-labelledby="app-preview-title">
+    <!-- ========================================
+         APP SHOWCASE
+         ======================================== -->
+    <section id="app" class="app-showcase section" aria-labelledby="app-showcase-title">
       <div class="container">
         <header class="section-header">
           <span class="section-header__tag">Mobile Application</span>
-          <h2 class="section-header__title" id="app-preview-title">Our Android Application</h2>
-          <p class="section-header__description">The full Virtual Chemistry Lab experience in your pocket — offline, bilingual, and completely free.</p>
+          <h2 class="section-header__title" id="app-showcase-title">Our Android Application</h2>
+          <p class="section-header__description">The complete Virtual Chemistry Lab experience in your pocket — offline, bilingual, and completely free.</p>
         </header>
 
-        <div class="app-showcase__layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: center;">
+        <div class="app-showcase__layout">
           <div class="app-showcase__visual">
             <div class="app-showcase__phone">
               <div class="app-showcase__phone-frame">
@@ -406,210 +519,420 @@
                     </div>
                     <img class="app-showcase__phone-logo" src="assets/images/logo.png" alt="" width="80" height="80">
                     <p class="app-showcase__phone-tagline">Making Practical Chemistry Learning Accessible</p>
+                    <div style="margin-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); width: 100%; max-width: 200px;">
+                      <button class="btn btn--primary btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Virtual Practicals</button>
+                      <button class="btn btn--secondary btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Reaction Explorer</button>
+                      <button class="btn btn--outline btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Notes & PYQs</button>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-
-          <div class="app-showcase__features">
-            <article class="app-feature">
-              <div class="app-feature__icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                </svg>
-              </div>
-              <div class="app-feature__text">
-                <h4 class="app-feature__title">Virtual Practicals</h4>
-                <p class="app-feature__desc">Guided step-by-step simulations of CBSE/NCERT practical experiments with realistic visuals and observations.</p>
-              </div>
-            </article>
-            <article class="app-feature">
-              <div class="app-feature__icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="11" cy="11" r="8"/>
-                  <path d="M21 21l-4.35-4.35"/>
-                </svg>
-              </div>
-              <div class="app-feature__text">
-                <h4 class="app-feature__title">Reaction Explorer</h4>
-                <p class="app-feature__desc">Free-form chemistry sandbox — mix any chemicals and see reactions with balanced equations and safety guidance.</p>
-              </div>
-            </article>
-            <article class="app-feature">
-              <div class="app-feature__icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <polyline points="14 2 14 8 20 8"/>
-                  <line x1="16" y1="13" x2="8" y2="13"/>
-                </svg>
-              </div>
-              <div class="app-feature__text">
-                <h4 class="app-feature__title">Notes & PYQs</h4>
-                <p class="app-feature__desc">Chapter-wise notes, important formulas, and previous year questions for all supported boards.</p>
-              </div>
-            </article>
-            <article class="app-feature">
-              <div class="app-feature__icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10"/>
-                  <path d="M12 6v6l4 2"/>
-                </svg>
-              </div>
-              <div class="app-feature__text">
-                <h4 class="app-feature__title">Progress & Focus</h4>
-                <p class="app-feature__desc">Study paths, revision queues, focus mode with Pomodoro timer, and detailed learning analytics.</p>
-              </div>
-            </article>
-            <article class="app-feature">
-              <div class="app-feature__icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
-              </div>
-              <div class="app-feature__text">
-                <h4 class="app-feature__title">Offline & Bilingual</h4>
-                <p class="app-feature__desc">Full offline access after first sync. Complete English/Hindi interface with bilingual search.</p>
-              </div>
-            </article>
+          <div>
+            <h3 style="margin-bottom: var(--space-6);">Everything You Need in One App</h3>
+            <p style="color: var(--color-600); margin-bottom: var(--space-8); font-size: var(--text-lg);">Designed for Indian students — works offline, supports Hindi & English, aligned with your curriculum.</p>
+            <div class="app-showcase__features">
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Virtual Practicals</h4>
+                  <p class="app-feature__desc">Guided step-by-step simulations of CBSE/NCERT practical experiments with realistic visuals and observations.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Reaction Explorer</h4>
+                  <p class="app-feature__desc">Free-form sandbox — mix any chemicals and see reactions with balanced equations and safety guidance.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Notes & PYQs</h4>
+                  <p class="app-feature__desc">Chapter-wise notes, important formulas, and previous year questions for all supported boards.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Progress & Focus</h4>
+                  <p class="app-feature__desc">Study paths, revision queues, focus mode with Pomodoro timer, and detailed learning analytics.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Offline & Bilingual</h4>
+                  <p class="app-feature__desc">Full offline access after first sync. Complete English/Hindi interface with bilingual search.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">100% Free Forever</h4>
+                  <p class="app-feature__desc">No subscriptions, no ads, no premium features locked behind paywalls. Every experiment, note, and tool — completely free for all students.</p>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
 
         <div style="text-align: center; margin-top: var(--space-10);">
-          <a href="app.html" class="btn btn--primary btn--lg">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-            </svg>
-            View App Details & Download
+          <a href="#" class="btn btn--primary btn--lg" aria-label="Download from Google Play Store (link to be added)">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.545,10.239v3.821h5.445c-0.712,2.315-2.647,3.972-5.445,3.972c-3.327,0-6.043-2.691-6.043-6.009c0-3.317,2.716-6.009,6.043-6.009c1.498,0,2.866,0.539,3.839,1.437l2.627-2.627C17.376,3.168,15.112,2,12.545,2C7.378,2,3.189,6.213,3.189,11.413c0,5.198,4.189,9.413,9.355,9.413c5.238,0,9.176-3.635,9.176-8.764h-3.338c0,3.071-2.167,5.163-5.203,5.163c-2.859,0-4.977-2.144-4.977-5.049c0-3.038,2.34-5.031,5.191-5.031c1.463,0,2.773,0.532,3.735,1.396L17.83,1.761C15.991,0.638,13.78,0,11.384,0C6.238,0,2.061,4.187,2.061,9.368c0,5.175,4.177,9.368,9.333,9.368c4.784,0,8.123-2.634,8.123-6.538c0-2.011-0.778-3.642-2.069-4.803l-2.076,2.076C15.055,9.743,13.901,10.239,12.545,10.239z"/></svg>
+            <span>Get it on Google Play</span>
+          </a>
+          <a href="#" class="btn btn--outline btn--lg" aria-label="Download APK directly (link to be added)">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span>Direct APK Download</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Boards Preview -->
-    <section class="boards-preview section" style="background: var(--color-50);" aria-labelledby="boards-preview-title">
+    <!-- ========================================
+         EDUCATION BOARDS
+         ======================================== -->
+    <section id="boards" class="boards section" style="background: var(--color-50);" aria-labelledby="boards-title">
       <div class="container">
         <header class="section-header">
           <span class="section-header__tag">Curriculum Coverage</span>
-          <h2 class="section-header__title" id="boards-preview-title">Supported Education Boards</h2>
+          <h2 class="section-header__title" id="boards-title">Supported Education Boards</h2>
           <p class="section-header__description">Comprehensive coverage for Indian students across all major boards, Classes 9-12</p>
         </header>
 
-        <div class="board-tabs" role="tablist" aria-label="Board categories" style="margin-bottom: var(--space-8);">
-          <button class="board-tab board-tab--active" role="tab" aria-selected="true" data-board="cbse">CBSE</button>
-          <button class="board-tab" role="tab" aria-selected="false" data-board="icse">ICSE</button>
-          <button class="board-tab" role="tab" aria-selected="false" data-board="state">State Boards</button>
+        <div class="grid grid--3" style="max-width: 1000px; margin: 0 auto var(--space-12);">
+          <article class="card">
+            <div class="card__header">
+              <div class="card__icon" style="background: var(--color-primary-soft); color: var(--color-primary);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+              <div class="card__badge" style="background: var(--color-success-soft); color: var(--color-success);">Most Complete</div>
+            </div>
+            <h3 class="card__title">CBSE</h3>
+            <p style="color: var(--color-600);">Central Board of Secondary Education — National curriculum with full syllabus coverage for Classes 9-12 including all practicals, PYQs, and concept notes.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <div class="card__icon" style="background: var(--color-secondary-soft); color: var(--color-secondary);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
+              <div class="card__badge" style="background: var(--color-warning-soft); color: var(--color-warning);">Core Topics</div>
+            </div>
+            <h3 class="card__title">ICSE/ISC</h3>
+            <p style="color: var(--color-600);">Council for the Indian School Certificate Examinations — Core chemistry topics for Classes 9-12. Expanding coverage for 2026-27.</p>
+          </article>
+          <article class="card">
+            <div class="card__header">
+              <div class="card__icon" style="background: var(--color-accent-soft); color: var(--color-accent);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg></div>
+              <div class="card__badge" style="background: var(--color-accent-soft); color: var(--color-accent);">Varies by State</div>
+            </div>
+            <h3 class="card__title">State Boards</h3>
+            <p style="color: var(--color-600);">7+ major State Boards supported. Coverage varies — some have full syllabus, others have core topics. Actively expanding.</p>
+          </article>
         </div>
 
+        <div class="board-tabs" role="tablist" aria-label="Education board categories">
+          <button class="board-tab board-tab--active" role="tab" aria-selected="true" data-board="cbse">CBSE</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="icse">ICSE</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="up">UP Board</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="bihar">Bihar Board</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="mp">MP Board</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="rajasthan">Rajasthan</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="haryana">Haryana</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="maharashtra">Maharashtra</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="punjab">Punjab</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="uttarakhand">Uttarakhand</button>
+          <button class="board-tab" role="tab" aria-selected="false" data-board="cisce">CISCE</button>
+        </div>
+
+        <!-- CBSE Panel -->
         <div class="board-panel board-panel--active" id="panel-cbse" role="tabpanel">
           <div class="board-grid grid grid--3">
             <article class="board-card">
               <div class="board-card__header">
-                <div class="board-card__icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
-                </div>
+                <div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
                 <h3 class="board-card__title">Classes 9-10</h3>
               </div>
               <div class="board-card__classes">
                 <span class="board-class">Class 9</span>
                 <span class="board-class">Class 10</span>
               </div>
-              <div class="board-card__status">
-                <span class="board-card__status-dot" aria-hidden="true"></span>
-                <span>Full syllabus covered</span>
-              </div>
+              <ul style="font-size: var(--text-sm); color: var(--color-600); line-height: 2; padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Matter in Our Surroundings</li>
+                <li>Atoms and Molecules</li>
+                <li>Structure of the Atom</li>
+                <li>Chemical Reactions & Equations</li>
+                <li>Acids, Bases and Salts</li>
+                <li>Metals and Non-metals</li>
+                <li>Carbon and its Compounds</li>
+                <li>Periodic Classification</li>
+              </ul>
+              <div class="board-card__status"><span class="board-card__status-dot"></span><span>Full NCERT syllabus covered</span></div>
             </article>
             <article class="board-card">
               <div class="board-card__header">
-                <div class="board-card__icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
-                </div>
+                <div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
                 <h3 class="board-card__title">Classes 11-12</h3>
               </div>
               <div class="board-card__classes">
                 <span class="board-class">Class 11</span>
                 <span class="board-class">Class 12</span>
               </div>
-              <div class="board-card__status">
-                <span class="board-card__status-dot" aria-hidden="true"></span>
-                <span>Full syllabus covered</span>
-              </div>
+              <ul style="font-size: var(--text-sm); color: var(--color-600); line-height: 2; padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Some Basic Concepts of Chemistry</li>
+                <li>Structure of Atom</li>
+                <li>Classification of Elements</li>
+                <li>Chemical Bonding</li>
+                <li>States of Matter</li>
+                <li>Thermodynamics</li>
+                <li>Equilibrium</li>
+                <li>Redox Reactions</li>
+                <li>Hydrogen, s-block, p-block</li>
+                <li>Organic Chemistry Basics</li>
+                <li>Solid State, Solutions</li>
+                <li>Electrochemistry, Kinetics</li>
+                <li>Surface Chemistry</li>
+                <li>p/d/f-block Elements</li>
+                <li>Coordination Compounds</li>
+                <li>Haloalkanes, Alcohols</li>
+                <li>Aldehydes, Ketones, Acids</li>
+                <li>Amines, Biomolecules</li>
+                <li>Polymers, Chemistry in Daily Life</li>
+              </ul>
+              <div class="board-card__status"><span class="board-card__status-dot"></span><span>Full NCERT syllabus covered</span></div>
             </article>
             <article class="board-card">
               <div class="board-card__header">
-                <div class="board-card__icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                </div>
-                <h3 class="board-card__title">Practicals</h3>
+                <div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+                <h3 class="board-card__title">Practicals (Classes 11-12)</h3>
               </div>
               <div class="board-card__classes">
                 <span class="board-class">Salt Analysis</span>
                 <span class="board-class">Titrations</span>
                 <span class="board-class">Organic Tests</span>
               </div>
-              <div class="board-card__status">
-                <span class="board-card__status-dot" aria-hidden="true"></span>
-                <span>All NCERT practicals</span>
-              </div>
+              <ul style="font-size: var(--text-sm); color: var(--color-600); line-height: 2; padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Volumetric Analysis (Titrations)</li>
+                <li>Qualitative Analysis (Salt Analysis)</li>
+                <li>Organic Compound Detection</li>
+                <li>Functional Group Tests</li>
+                <li>Preparation of Inorganic Compounds</li>
+                <li>Chromatography</li>
+              </ul>
+              <div class="board-card__status"><span class="board-card__status-dot"></span><span>All NCERT practicals simulated</span></div>
             </article>
           </div>
         </div>
 
+        <!-- ICSE Panel -->
         <div class="board-panel" id="panel-icse" role="tabpanel" hidden>
-          <div class="board-grid grid grid--3">
+          <div class="board-grid grid grid--2">
             <article class="board-card">
-              <div class="board-card__header">
-                <div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
-                <h3 class="board-card__title">Classes 9-10</h3>
-              </div>
+              <div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div>
               <div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div>
+              <ul style="font-size: var(--text-sm); color: var(--color-600); line-height: 2; padding-left: var(--space-6); margin-top: var(--space-4);"><li>Matter and its Composition</li><li>Atomic Structure</li><li>Periodic Table</li><li>Chemical Bonding</li><li>Acids, Bases, Salts</li><li>Analytical Chemistry</li><li>Mole Concept</li><li>Electrolysis</li></ul>
               <div class="board-card__status"><span class="board-card__status-dot"></span><span>Core topics available</span></div>
             </article>
             <article class="board-card">
-              <div class="board-card__header">
-                <div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
-                <h3 class="board-card__title">Classes 11-12</h3>
-              </div>
+              <div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12 (ISC)</h3></div>
               <div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div>
+              <ul style="font-size: var(--text-sm); color: var(--color-600); line-height: 2; padding-left: var(--space-6); margin-top: var(--space-4);"><li>Atomic Structure & Periodicity</li><li>Chemical Bonding</li><li>States of Matter</li><li>Thermodynamics</li><li>Equilibrium</li><li>Redox & Electrochemistry</li><li>Organic Chemistry</li><li>Polymers & Biomolecules</li></ul>
               <div class="board-card__status"><span class="board-card__status-dot"></span><span>Expanding coverage</span></div>
             </article>
           </div>
         </div>
 
-        <div class="board-panel" id="panel-state" role="tabpanel" hidden>
-          <div class="board-grid grid grid--4">
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">UP Board</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Bihar Board</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">MP Board</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Rajasthan</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Haryana</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
-            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Maharashtra</h3></div><div class="board-card__classes"><span class="board-class">Classes 9-12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Expanding</span></div></article>
+        <!-- State Board Panels -->
+        <div class="board-panel" id="panel-up" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>UPMSP syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-bihar" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>BSEB syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-mp" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>MPBSE syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-rajasthan" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>RBSE syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-haryana" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>HBSE syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-maharashtra" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>MSBSHSE syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Expanding coverage</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-punjab" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>PSEB syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-uttarakhand" role="tabpanel" hidden>
+          <div class="board-grid grid grid--3">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 9-10</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>UBSE syllabus aligned</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">Classes 11-12</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h3 class="board-card__title">Practicals</h3></div><div class="board-card__classes"><span class="board-class">Board prescribed</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core experiments</span></div></article>
+          </div>
+        </div>
+
+        <div class="board-panel" id="panel-cisce" role="tabpanel" hidden>
+          <div class="board-grid grid grid--2">
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">ICSE (Classes 9-10)</h3></div><div class="board-card__classes"><span class="board-class">Class 9</span><span class="board-class">Class 10</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Core topics available</span></div></article>
+            <article class="board-card"><div class="board-card__header"><div class="board-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h3 class="board-card__title">ISC (Classes 11-12)</h3></div><div class="board-card__classes"><span class="board-class">Class 11</span><span class="board-class">Class 12</span></div><div class="board-card__status"><span class="board-card__status-dot"></span><span>Expanding coverage</span></div></article>
           </div>
         </div>
 
         <div style="text-align: center; margin-top: var(--space-8);">
-          <a href="boards.html" class="btn btn--outline btn--lg">View All Boards & Details</a>
+          <p style="color: var(--color-600); max-width: 800px; margin: 0 auto var(--space-6);"><strong>Note:</strong> Coverage varies by board. CBSE has the most complete syllabus coverage. We clearly indicate coverage status for each board above. Content is aligned with 2026-27 syllabi.</p>
         </div>
       </div>
     </section>
 
-    <!-- FAQ Preview -->
-    <section class="faq-preview section" aria-labelledby="faq-preview-title">
+    <!-- ========================================
+         ABOUT US
+         ======================================== -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header" style="max-width: 800px; margin: 0 auto var(--space-12); text-align: center;">
+          <span class="section-header__tag">Our Story</span>
+          <h2 class="section-header__title" id="about-title">About Virtual Chemistry Lab</h2>
+          <p class="section-header__description">Our mission, our story, and why we believe every student deserves hands-on chemistry education.</p>
+        </header>
+
+        <article style="max-width: 800px; margin: 0 auto; line-height: var(--leading-relaxed);">
+          <h3 style="margin-bottom: var(--space-4);">Why Virtual Chemistry Lab Was Created</h3>
+          <p style="margin-bottom: var(--space-6);">In 2023, while visiting a government school in rural India, we witnessed a chemistry class where students were memorizing chemical equations from a textbook — without ever having seen a test tube, a burette, or a single chemical reaction in real life. The school had a "laboratory" on paper, but in reality: no chemicals, broken equipment, and no budget for consumables.</p>
+          
+          <p style="margin-bottom: var(--space-6);">This wasn't an isolated case. Across India, thousands of schools — especially government schools in rural and semi-urban areas — lack functional chemistry laboratories. Even in schools with labs, large class sizes mean many students only watch demonstrations rather than performing experiments themselves.</p>
+
+          <p style="margin-bottom: var(--space-6);">The result? Students memorize procedures for board exams without understanding the underlying chemistry. They learn that "effervescence occurs" but never see bubbles form. They learn "white precipitate forms" but never witness the cloudiness appear. The disconnect between theory and experience creates a generation that fears chemistry rather than understanding it.</p>
+
+          <h3 style="margin-bottom: var(--space-4); margin-top: var(--space-8);">Why Practical Understanding Matters</h3>
+          <p style="margin-bottom: var(--space-6);">Chemistry is fundamentally an experimental science. The concepts — reaction rates, equilibrium, acid-base behavior, redox processes — were discovered through observation and experimentation. Reading about them is not the same as experiencing them.</p>
+
+          <p style="margin-bottom: var(--space-6);">When a student <em>sees</em> magnesium ribbon burn with a brilliant white flame, they understand reactivity series viscerally. When they <em>watch</em> phenolphthalein turn pink at the endpoint of a titration, the concept of neutralization becomes concrete. When they <em>smell</em> the pungent ammonia from an ammonium salt test, qualitative analysis stops being abstract.</p>
+
+          <p style="margin-bottom: var(--space-6);">Virtual simulations, while not a replacement for hands-on work, can bridge this gap. They provide:</p>
+          <ul style="padding-left: var(--space-6); margin-bottom: var(--space-6);">
+            <li>Visual and interactive representation of molecular-level processes</li>
+            <li>Safe exploration of dangerous or expensive reactions</li>
+            <li>Immediate feedback on observations and balanced equations</li>
+            <li>Repeatable experiments without consumable costs</li>
+            <li>Accessibility on devices students already have</li>
+          </ul>
+
+          <h3 style="margin-bottom: var(--space-4); margin-top: var(--space-8);">Our Commitment</h3>
+          <p style="margin-bottom: var(--space-6);">Virtual Chemistry Lab is built on three pillars:</p>
+          
+          <div class="grid grid--3" style="margin-top: var(--space-6); margin-bottom: var(--space-8);">
+            <article class="card">
+              <h4 style="margin-bottom: var(--space-2);">🔬 Accuracy</h4>
+              <p style="color: var(--color-600); font-size: var(--text-sm);">Every reaction, equation, and observation is verified against NCERT textbooks and standard chemistry references. No invented reactions, no simplified inaccuracies.</p>
+            </article>
+            <article class="card">
+              <h4 style="margin-bottom: var(--space-2);">🌍 Accessibility</h4>
+              <p style="color: var(--color-600); font-size: var(--text-sm);">Free forever. Works offline. Bilingual (English/Hindi). Runs on low-end Android devices. No login required. No ads. No data collection.</p>
+            </article>
+            <article class="card">
+              <h4 style="margin-bottom: var(--space-2);">🛡️ Safety First</h4>
+              <p style="color: var(--color-600); font-size: var(--text-sm);">Dr. Bandar, our monkey scientist mascot, provides context-appropriate safety warnings. We never encourage unsafe experiments or home chemistry without supervision.</p>
+            </article>
+          </div>
+
+          <h3 style="margin-bottom: var(--space-4); margin-top: var(--space-8);">Our Vision for Students Across India</h3>
+          <p style="margin-bottom: var(--space-6);">We envision a future where:</p>
+          <ul style="padding-left: var(--space-6); margin-bottom: var(--space-6);">
+            <li>A student in a remote village school can explore the same reactions as a student in a top-tier urban school</li>
+            <li>Teachers have a reliable, curriculum-aligned tool to demonstrate experiments when lab access is limited</li>
+            <li>Chemistry is seen as a subject of discovery and wonder, not memorization and fear</li>
+            <li>Every student, regardless of their school's resources, can develop scientific thinking through practical chemistry</li>
+          </ul>
+
+          <p style="margin-bottom: var(--space-6);"><strong>This is not a commercial venture.</strong> Virtual Chemistry Lab is an educational initiative. We don't sell student data, we don't show ads, we don't have premium tiers. The platform is free because we believe access to quality science education is a right, not a privilege.</p>
+
+          <p style="margin-bottom: 0;">If you're a student, teacher, or anyone who believes in this mission — welcome. Explore, learn, and share. Together, we can make practical chemistry accessible to every student in India.</p>
+        </article>
+
+        <div class="grid grid--3" style="margin-top: var(--space-12);">
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Student-First</h3>
+            <p style="color: var(--color-600);">Every decision starts with: "Does this help students learn better?" No dark patterns, no engagement traps, no data monetization.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Scientific Integrity</h3>
+            <p style="color: var(--color-600);">Content verified against standard references. Errors corrected transparently. No pseudoscience, no shortcuts.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Inclusive Design</h3>
+            <p style="color: var(--color-600);">Works for students with different abilities, languages, devices, and internet access. Accessibility is not an afterthought.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Teacher-Respectful</h3>
+            <p style="color: var(--color-600);">We support teachers, not replace them. Our tools are designed for classroom use and homework support.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Transparent & Honest</h3>
+            <p style="color: var(--color-600);">We clearly distinguish between simulation and reality. We don't claim virtual replaces physical labs.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom: var(--space-3);">Sustainable & Free</h3>
+            <p style="color: var(--color-600);">No venture capital pressure. No pivot to paid models. Funded by grants and community support to stay free forever.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         FAQs
+         ======================================== -->
+    <section id="faq" class="faq section" style="background: var(--color-50);" aria-labelledby="faq-title">
       <div class="container">
         <header class="section-header">
           <span class="section-header__tag">Common Questions</span>
-          <h2 class="section-header__title" id="faq-preview-title">Frequently Asked Questions</h2>
+          <h2 class="section-header__title" id="faq-title">Frequently Asked Questions</h2>
           <p class="section-header__description">Quick answers to common questions about Virtual Chemistry Lab</p>
         </header>
 
         <div class="faq__list" style="max-width: 800px; margin: 0 auto;">
+          
           <details class="faq__item" open>
             <summary class="faq__question">
               <span>What is Virtual Chemistry Lab?</span>
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="faq__answer">
-              <p>Virtual Chemistry Lab is a free educational platform that makes practical chemistry learning accessible to every student in India. It includes a web-based reaction explorer and a comprehensive Android app with virtual experiments, curriculum-aligned notes, PYQs, and progress tracking for CBSE, ICSE, and State Board students (Classes 9-12).</p>
+              <p>Virtual Chemistry Lab is a free educational platform that makes practical chemistry learning accessible to every student in India. It includes a web-based Chemistry Reaction Explorer and a comprehensive Android app with virtual experiments, curriculum-aligned notes, previous year questions (PYQs), progress tracking, and a focus mode timer for CBSE, ICSE, and State Board students (Classes 9-12).</p>
             </div>
           </details>
 
@@ -619,7 +942,25 @@
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="faq__answer">
-              <p>Yes! Virtual Chemistry Lab is 100% free for all students and teachers. There are no subscriptions, no premium tiers, no hidden fees, and no advertisements. Our mission is to make quality chemistry education accessible to everyone, regardless of their school's resources.</p>
+              <p>Yes! Virtual Chemistry Lab is 100% free for all students, teachers, and schools. There are no subscriptions, no premium tiers, no hidden fees, no advertisements, and no in-app purchases. Our mission is to make quality chemistry education accessible to everyone, regardless of their school's resources or ability to pay.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Who can use this platform?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Virtual Chemistry Lab is designed for:</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li><strong>Students</strong> in Classes 9-12 following CBSE, ICSE, or major State Board curricula</li>
+                <li><strong>Teachers</strong> looking for demonstration tools or homework supplements</li>
+                <li><strong>Schools</strong> with limited laboratory infrastructure</li>
+                <li><strong>Parents</strong> supporting their children's science education</li>
+                <li><strong>Anyone</strong> interested in learning chemistry through interactive exploration</li>
+              </ul>
+              <p style="margin-top: var(--space-4);">The platform is especially valuable for students in government and rural schools that lack laboratory facilities.</p>
             </div>
           </details>
 
@@ -629,7 +970,41 @@
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="faq__answer">
-              <p>We support CBSE, ICSE, and major State Boards including UP, Bihar, MP, Rajasthan, Haryana, Maharashtra, Punjab, Uttarakhand, and CISCE. Content is aligned with the 2026-27 syllabus for Classes 9-12. Coverage varies by board — CBSE has the most complete coverage.</p>
+              <p>We support the following boards for Classes 9-12 (2026-27 syllabus):</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4); columns: 2; column-gap: var(--space-8);">
+                <li>CBSE (Central Board of Secondary Education) — Full coverage</li>
+                <li>ICSE/ISC (Council for the Indian School Certificate Examinations) — Core topics</li>
+                <li>UP Board (UPMSP)</li>
+                <li>Bihar Board (BSEB)</li>
+                <li>MP Board (MPBSE)</li>
+                <li>Rajasthan Board (RBSE)</li>
+                <li>Haryana Board (HBSE)</li>
+                <li>Maharashtra Board (MSBSHSE) — Expanding</li>
+                <li>Punjab Board (PSEB)</li>
+                <li>Uttarakhand Board (UBSE)</li>
+              </ul>
+              <p style="margin-top: var(--space-4);"><strong>Note:</strong> Coverage varies by board. CBSE has the most complete syllabus coverage. We clearly indicate coverage status for each board on the Education Boards section above.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Which classes are supported?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Classes 9, 10, 11, and 12 (corresponding to Secondary and Senior Secondary levels in the Indian education system). Content is organized by class and chapter according to each board's syllabus.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Is the Android application available?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Yes! The Virtual Chemistry Lab Android app is available for free download. It requires Android 7.0 (Nougat) or higher and approximately 200 MB of storage. The app works fully offline after initial content sync and includes all features: virtual practicals, reaction explorer, notes, PYQs, progress tracking, focus mode, and bilingual (English/Hindi) interface.</p>
+              <p style="margin-top: var(--space-4);">See the <a href="#app" style="color: var(--color-primary);">Our App section</a> for download links and detailed features.</p>
             </div>
           </details>
 
@@ -639,7 +1014,15 @@
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="faq__answer">
-              <p>Yes! Our virtual experiments provide interactive simulations with realistic observations, balanced equations, and explanations. While they complement (not replace) hands-on lab work, they provide deep conceptual understanding of chemical principles and experimental procedures — especially valuable for schools with limited lab facilities.</p>
+              <p>Yes! Our virtual experiments provide interactive simulations with realistic observations, balanced chemical equations, and detailed explanations. While they <strong>complement but do not replace</strong> hands-on laboratory work under qualified teacher supervision, they provide deep conceptual understanding of chemical principles and experimental procedures — especially valuable for schools with limited or no lab facilities.</p>
+              <p style="margin-top: var(--space-4);">Students can:</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Visualize molecular-level processes that are invisible in real labs</li>
+                <li>Safely explore dangerous or expensive reactions</li>
+                <li>Repeat experiments unlimited times without consumable costs</li>
+                <li>Receive immediate feedback on observations and calculations</li>
+                <li>Learn at their own pace with step-by-step guidance</li>
+              </ul>
             </div>
           </details>
 
@@ -649,29 +1032,341 @@
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="faq__answer">
-              <p>Absolutely. Virtual Chemistry Lab was specifically created to address the needs of students in government and rural schools that lack laboratory infrastructure. The platform works offline on low-cost Android devices, supports Hindi and English, and requires no expensive equipment or internet connection for core features.</p>
+              <p>Absolutely. Virtual Chemistry Lab was specifically created to address the needs of students in government and rural schools that lack laboratory infrastructure. The platform:</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Works offline on low-cost Android devices (common in government schools)</li>
+                <li>Supports Hindi and English with bilingual search</li>
+                <li>Requires no expensive equipment or constant internet connection</li>
+                <li>Is completely free with no hidden costs</li>
+                <li>Aligns with NCERT and State Board curricula used in government schools</li>
+              </ul>
             </div>
           </details>
-        </div>
 
-        <div style="text-align: center; margin-top: var(--space-8);">
-          <a href="faq.html" class="btn btn--outline btn--lg">View All FAQs</a>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Can students perform real experiments using this website?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p><strong>No.</strong> Virtual Chemistry Lab provides <strong>simulations and educational exploration tools only</strong>. The Chemistry Reaction Explorer on the website and the virtual practicals in the app are computer simulations — they show what happens in a reaction through visualizations, balanced equations, and observation descriptions.</p>
+              <p style="margin-top: var(--space-4);"><strong>Important safety notice:</strong> Never attempt to perform chemical experiments shown in the simulations without proper laboratory facilities, safety equipment (goggles, gloves, lab coat, fume hood), qualified instructor supervision, and institutional approval. Chemical reactions can produce heat, toxic gases, corrosive substances, and explosions. The safety warnings shown in the app are not exhaustive — always consult Safety Data Sheets (SDS) and follow your institution's laboratory protocols.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>How can I share feedback or report an issue?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>We welcome all feedback! You can:</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li>Use the <a href="#feedback" style="color: var(--color-primary);">Feedback section</a> below (suggestions, bug reports, feature requests, general questions)</li>
+                <li>Use the in-app feedback feature in the Android app</li>
+                <li>Email us at <a href="mailto:feedback@virtualchemistrylab.in" style="color: var(--color-primary);">feedback@virtualchemistrylab.in</a> (placeholder)</li>
+                <li>Contact us through the <a href="#contact" style="color: var(--color-primary);">Contact section</a></li>
+              </ul>
+              <p style="margin-top: var(--space-4);">We read every submission and use feedback to prioritize new features and content improvements.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Does the platform work offline?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p><strong>Android App:</strong> Yes, fully offline after initial content download. All experiments, notes, PYQs, and the reaction explorer work without internet. Periodic online sync is needed for updates and progress backup.</p>
+              <p style="margin-top: var(--space-4);"><strong>Website:</strong> The website requires an internet connection. The Chemistry Reaction Explorer loads chemical data on first visit and caches it for subsequent use, but initial load requires connectivity.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Is my data private? Do you collect personal information?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>We take privacy seriously:</p>
+              <ul style="padding-left: var(--space-6); margin-top: var(--space-4);">
+                <li><strong>No account required</strong> — use the app and website without signing up</li>
+                <li><strong>No personal data collected</strong> — we don't ask for name, email, phone, or location</li>
+                <li><strong>Progress stored locally</strong> — your learning data stays on your device</li>
+                <li><strong>No tracking or analytics</strong> — we don't use Google Analytics, Firebase, or similar services</li>
+                <li><strong>Feedback is optional</strong> — only submitted if you choose to use the feedback form</li>
+              </ul>
+              <p style="margin-top: var(--space-4);">See our <a href="privacy.html" style="color: var(--color-primary);">Privacy Policy</a> for full details.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>How often is content updated?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Content is updated annually to align with the latest board syllabi (typically for the upcoming academic year). The app notifies users when updates are available. The website always reflects the latest version. We also push corrections promptly if any errors are reported.</p>
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span>Can I use this for competitive exam preparation (NEET, JEE)?</span>
+              <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">
+              <p>Virtual Chemistry Lab covers the Class 11-12 CBSE syllabus comprehensively, which forms the foundation for NEET and JEE chemistry. The concept notes, reaction explorer, and PYQs are valuable for building conceptual understanding. However, for dedicated competitive exam preparation, we recommend supplementing with specialized NEET/JEE coaching materials and test series.</p>
+            </div>
+          </details>
+
         </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
+    <!-- ========================================
+         FEEDBACK
+         ======================================== -->
+    <section id="feedback" class="feedback section" aria-labelledby="feedback-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-header__tag">Your Voice Matters</span>
+          <h2 class="section-header__title" id="feedback-title">Feedback & Suggestions</h2>
+          <p class="section-header__description">Your feedback helps us make Virtual Chemistry Lab better for every student. Share suggestions, report issues, or request new features.</p>
+        </header>
+
+        <div class="feedback__layout">
+          <div class="feedback__info">
+            <h3 style="margin-bottom: var(--space-4);">We're Listening</h3>
+            <p class="feedback__desc">Every piece of feedback is read by our team. We use your input to prioritize new features, fix bugs, and improve content accuracy.</p>
+
+            <div class="feedback__types">
+              <div class="feedback-type">
+                <div class="feedback-type__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+                <div>
+                  <h4 class="feedback-type__title">Feature Requests</h4>
+                  <p class="feedback-type__desc">New experiments, board coverage, language support, or any feature you'd love to see.</p>
+                </div>
+              </div>
+              <div class="feedback-type">
+                <div class="feedback-type__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+                <div>
+                  <h4 class="feedback-type__title">Bug Reports</h4>
+                  <p class="feedback-type__desc">App crashes, incorrect reactions, display issues, or anything not working as expected.</p>
+                </div>
+              </div>
+              <div class="feedback-type">
+                <div class="feedback-type__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg></div>
+                <div>
+                  <h4 class="feedback-type__title">Content Corrections</h4>
+                  <p class="feedback-type__desc">Found an error in a reaction, equation, or syllabus mapping? Help us keep content accurate.</p>
+                </div>
+              </div>
+              <div class="feedback-type">
+                <div class="feedback-type__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+                <div>
+                  <h4 class="feedback-type__title">General Questions</h4>
+                  <p class="feedback-type__desc">Anything else — partnership inquiries, teacher resources, or just saying hello.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback__form-container">
+            <form class="feedback-form" data-ajax="true" data-endpoint="/api/feedback" novalidate>
+              <input type="hidden" name="source" value="website">
+              <input type="hidden" name="page" value="feedback">
+              
+              <div class="form-group">
+                <label class="form-label" for="feedbackType">Feedback Type <span aria-hidden="true">*</span></label>
+                <select id="feedbackType" name="type" class="form-select" required>
+                  <option value="">Select a category</option>
+                  <option value="feature">Feature Request</option>
+                  <option value="bug">Bug Report</option>
+                  <option value="content">Content Correction</option>
+                  <option value="question">General Question</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="feedbackName">Your Name (optional)</label>
+                  <input type="text" id="feedbackName" name="name" class="form-input" placeholder="Enter your name" maxlength="100">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="feedbackEmail">Email (optional)</label>
+                  <input type="email" id="feedbackEmail" name="email" class="form-input" placeholder="email@example.com" maxlength="100">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="feedbackSubject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="feedbackSubject" name="subject" class="form-input" placeholder="Brief summary of your feedback" maxlength="200" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="feedbackMessage">Message <span aria-hidden="true">*</span></label>
+                <textarea id="feedbackMessage" name="message" class="form-textarea" placeholder="Describe your feedback in detail..." maxlength="2000" required></textarea>
+                <p style="font-size: var(--text-xs); color: var(--color-500); margin-top: var(--space-1);">Maximum 2000 characters</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="feedbackAppVersion">App Version (if applicable)</label>
+                <input type="text" id="feedbackAppVersion" name="app_version" class="form-input" placeholder="e.g., 1.0.1 (found in Settings)" maxlength="20">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="feedbackDevice">Device/OS (if reporting a bug)</label>
+                <input type="text" id="feedbackDevice" name="device" class="form-input" placeholder="e.g., Samsung Galaxy A52, Android 13" maxlength="100">
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full form-submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                Submit Feedback
+              </button>
+
+              <div class="form-message" data-form-message></div>
+            </form>
+
+            <div style="margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--color-200);">
+              <h4 style="margin-bottom: var(--space-3);">Other Ways to Share Feedback</h4>
+              <ul style="color: var(--color-600); line-height: 2; padding-left: var(--space-6); text-align: left;">
+                <li><strong>In-App Feedback:</strong> Use the feedback button in the Android app (Settings → Feedback)</li>
+                <li><strong>Email:</strong> <a href="mailto:feedback@virtualchemistrylab.in" style="color: var(--color-primary);">feedback@virtualchemistrylab.in</a> (placeholder)</li>
+                <li><strong>GitHub Issues:</strong> <a href="#" style="color: var(--color-primary);">Report technical issues</a> (for developers)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT
+         ======================================== -->
+    <section id="contact" class="contact section" style="background: var(--color-50);" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-header__tag">Get in Touch</span>
+          <h2 class="section-header__title" id="contact-title">Contact Us</h2>
+          <p class="section-header__desc">Get in touch with the Virtual Chemistry Lab team. We'd love to hear from you.</p>
+        </header>
+
+        <div class="contact__layout">
+          <div class="contact__info">
+            <h3 style="margin-bottom: var(--space-4);">We're Here to Help</h3>
+            <p class="contact__desc">Whether you're a student with a question, a teacher looking for resources, a school administrator exploring partnerships, or a journalist — we'd love to hear from you.</p>
+
+            <div class="contact__methods">
+              <div class="contact-method">
+                <div class="contact-method__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                <div>
+                  <h3 class="contact-method__title">General Inquiries</h3>
+                  <p class="contact-method__value"><a href="mailto:hello@virtualchemistrylab.in" style="color: var(--color-primary);">hello@virtualchemistrylab.in</a></p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-method__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg></div>
+                <div>
+                  <h3 class="contact-method__title">Partnerships & Schools</h3>
+                  <p class="contact-method__value"><a href="mailto:partnerships@virtualchemistrylab.in" style="color: var(--color-primary);">partnerships@virtualchemistrylab.in</a></p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-method__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+                <div>
+                  <h3 class="contact-method__title">Media & Press</h3>
+                  <p class="contact-method__value"><a href="mailto:press@virtualchemistrylab.in" style="color: var(--color-primary);">press@virtualchemistrylab.in</a></p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-method__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+                <div>
+                  <h3 class="contact-method__title">Technical Support</h3>
+                  <p class="contact-method__value"><a href="mailto:support@virtualchemistrylab.in" style="color: var(--color-primary);">support@virtualchemistrylab.in</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact__social">
+              <a href="https://www.instagram.com/virtualchemistrylab?utm_source=qr&fqnt=MXdvM21sZGZteDV2dA==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771-4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4z"/></svg></a>
+              <a href="https://www.youtube.com/@chemistrylab-i3g" class="social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+              <a href="https://github.com" class="social-link" aria-label="GitHub" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+            </div>
+          </div>
+
+          <div class="contact__form-container">
+            <form class="contact-form" data-ajax="true" data-endpoint="/api/contact" novalidate>
+              <input type="hidden" name="source" value="website_contact_page">
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="contactName" name="name" class="form-input" placeholder="Your name" maxlength="100" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="contactEmail" name="email" class="form-input" placeholder="you@example.com" maxlength="100" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                <select id="contactSubject" name="subject" class="form-select" required>
+                  <option value="">Select a topic</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="partnership">School/Institutional Partnership</option>
+                  <option value="media">Media/Press Inquiry</option>
+                  <option value="technical">Technical Support</option>
+                  <option value="content">Content Correction</option>
+                  <option value="careers">Career Opportunities</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactOrganization">Organization/School (optional)</label>
+                <input type="text" id="contactOrganization" name="organization" class="form-input" placeholder="School, organization, or company name" maxlength="150">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contactMessage" name="message" class="form-textarea" placeholder="How can we help you?" maxlength="3000" required></textarea>
+                <p style="font-size: var(--text-xs); color: var(--color-500); margin-top: var(--space-1);">Maximum 3000 characters</p>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full form-submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                Send Message
+              </button>
+
+              <div class="form-message" data-form-message></div>
+            </form>
+
+            <div style="margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--color-200);">
+              <h4 style="margin-bottom: var(--space-3);">Response Time</h4>
+              <p style="color: var(--color-600); margin-bottom: 0;">We typically respond within <strong>2-3 business days</strong>. Urgent technical issues are prioritized. If you don't hear back within a week, please check your spam folder or send a follow-up.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         CTA SECTION
+         ======================================== -->
     <section class="cta" style="background: linear-gradient(135deg, var(--color-900) 0%, var(--color-800) 100%); color: var(--color-white); padding: var(--space-16) 0;" aria-labelledby="cta-title">
       <div class="container">
         <div style="max-width: 800px; margin: 0 auto; text-align: center;">
           <h2 class="cta__title" id="cta-title" style="color: var(--color-white); margin-bottom: var(--space-4);">Ready to Start Learning?</h2>
           <p class="cta__description" style="color: rgba(255,255,255,0.8); font-size: var(--text-lg); margin-bottom: var(--space-8);">Join thousands of students across India exploring chemistry for free. Download the app or try the web explorer today.</p>
           <div class="cta__actions" style="display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center;">
-            <a href="app.html" class="btn btn--primary btn--lg" style="background: var(--color-white); color: var(--color-primary);" onmouseover="this.style.background='var(--color-100)'" onmouseout="this.style.background='var(--color-white)'">
+            <a href="#app" class="btn btn--primary btn--lg" style="background: var(--color-white); color: var(--color-primary);" onmouseover="this.style.background='var(--color-100)'" onmouseout="this.style.background='var(--color-white)'">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
               Download Android App
             </a>
-            <a href="explore.html" class="btn btn--outline btn--lg" style="border-color: var(--color-white); color: var(--color-white);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">
+            <a href="#explore" class="btn btn--outline btn--lg" style="border-color: var(--color-white); color: var(--color-white);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
               Try Reaction Explorer
             </a>
@@ -681,19 +1376,21 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a href="index.html" class="footer__logo" aria-label="Virtual Chemistry Lab - Home">
+          <a href="#home" class="footer__logo" aria-label="Virtual Chemistry Lab - Home">
             <img class="footer__logo-icon" src="assets/images/logo.png" alt="" width="32" height="32" loading="lazy" decoding="async">
             <span class="footer__logo-text">Virtual Chemistry Lab</span>
           </a>
           <p class="footer__tagline">Making Practical Chemistry Learning Accessible to Every Student in India. Free, interactive, and curriculum-aligned.</p>
           <div class="footer__social">
             <a href="https://www.instagram.com/virtualchemistrylab?utm_source=qr&fqnt=MXdvM21sZGZteDV2dA==" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771-4.919 4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4z"/></svg>
             </a>
             <a href="https://www.youtube.com/@chemistrylab-i3g" class="footer__social-link" aria-label="YouTube" target="_blank" rel="noopener">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -705,19 +1402,19 @@
           <div class="footer__nav-group">
             <h4 class="footer__nav-title">Platform</h4>
             <ul class="footer__nav-list">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="explore.html">Explore Chemistry</a></li>
-              <li><a href="app.html">Download App</a></li>
-              <li><a href="boards.html">Education Boards</a></li>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#explore">Explore Chemistry</a></li>
+              <li><a href="#app">Download App</a></li>
+              <li><a href="#boards">Education Boards</a></li>
             </ul>
           </div>
           <div class="footer__nav-group">
             <h4 class="footer__nav-title">Learn</h4>
             <ul class="footer__nav-list">
-              <li><a href="about.html">About Us</a></li>
-              <li><a href="faq.html">FAQs</a></li>
-              <li><a href="feedback.html">Feedback</a></li>
-              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#faq">FAQs</a></li>
+              <li><a href="#feedback">Feedback</a></li>
+              <li><a href="#contact">Contact Us</a></li>
             </ul>
           </div>
           <div class="footer__nav-group">
@@ -749,14 +1446,63 @@
 
   <!-- Scripts -->
   <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/reaction-explorer.js"></script>
   <script>
-    // Homepage-specific initialization
+    // Single-page specific initialization
     document.addEventListener('DOMContentLoaded', function() {
       initHomepagePreview();
+      initCounterAnimations();
+      initBoardTabs();
     });
 
+    // Counter animation for hero stats
+    function initCounterAnimations() {
+      const counters = document.querySelectorAll('[data-count]');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const counter = entry.target;
+            const target = parseInt(counter.dataset.count);
+            animateCounter(counter, target);
+            observer.unobserve(counter);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      counters.forEach(counter => observer.observe(counter));
+    }
+
+    function animateCounter(element, target) {
+      let current = 0;
+      const increment = target / 50;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        element.textContent = Math.floor(current);
+      }, 30);
+    }
+
+    // Board tabs
+    function initBoardTabs() {
+      document.querySelectorAll('.board-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.board-tab').forEach(t => { 
+            t.classList.remove('board-tab--active'); 
+            t.setAttribute('aria-selected', 'false'); 
+          });
+          document.querySelectorAll('.board-panel').forEach(p => p.hidden = true);
+          tab.classList.add('board-tab--active');
+          tab.setAttribute('aria-selected', 'true');
+          document.getElementById('panel-' + tab.dataset.board).hidden = false;
+        });
+      });
+    }
+
+    // Homepage preview for reaction explorer
     function initHomepagePreview() {
-      // Load chemical data for preview
       fetch('assets/data/reactions.json')
         .then(r => r.json())
         .then(data => {
@@ -774,48 +1520,49 @@
             (data.reactions || []).map(r => [r.reactants.sort().join('+'), r])
           );
 
-          // Render chemical list
-          previewList.innerHTML = chemicals.slice(0, 12).map(chem => `
-            <div class="chemical-item" draggable="true" data-chemical-id="${chem.id}" style="padding: var(--space-2); cursor: grab;">
-              <div class="chemical-item__icon" style="background: ${chem.color}; color: ${getContrast(chem.color)}; width: 32px; height: 32px; font-size: var(--text-base);">${chem.icon}</div>
-              <div class="chemical-item__info" style="flex: 1; min-width: 0;">
-                <div class="chemical-item__name" style="font-size: var(--text-sm);">${chem.name}</div>
-                <div class="chemical-item__formula" style="font-size: var(--text-xs);">${chem.formula}</div>
+          if (previewList) {
+            previewList.innerHTML = chemicals.slice(0, 12).map(chem => `
+              <div class="chemical-item" draggable="true" data-chemical-id="${chem.id}" style="padding: var(--space-2); cursor: grab;">
+                <div class="chemical-item__icon" style="background: ${chem.color}; color: ${getContrast(chem.color)}; width: 32px; height: 32px; font-size: var(--text-base);">${chem.icon}</div>
+                <div class="chemical-item__info" style="flex: 1; min-width: 0;">
+                  <div class="chemical-item__name" style="font-size: var(--text-sm);">${chem.name}</div>
+                  <div class="chemical-item__formula" style="font-size: var(--text-xs);">${chem.formula}</div>
+                </div>
               </div>
-            </div>
-          `).join('');
+            `).join('');
 
-          // Drag and drop
-          document.querySelectorAll('#previewChemicalList .chemical-item').forEach(item => {
-            item.addEventListener('dragstart', e => {
-              e.dataTransfer.setData('text/plain', e.currentTarget.dataset.chemicalId);
-              e.currentTarget.style.opacity = '0.5';
+            // Drag and drop
+            document.querySelectorAll('#previewChemicalList .chemical-item').forEach(item => {
+              item.addEventListener('dragstart', e => {
+                e.dataTransfer.setData('text/plain', e.currentTarget.dataset.chemicalId);
+                e.currentTarget.style.opacity = '0.5';
+              });
+              item.addEventListener('dragend', e => {
+                e.currentTarget.style.opacity = '1';
+              });
             });
-            item.addEventListener('dragend', e => {
-              e.currentTarget.style.opacity = '1';
+
+            ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+              dropZone.addEventListener(eventName, e => { e.preventDefault(); e.stopPropagation(); });
             });
-          });
+            ['dragenter', 'dragover'].forEach(eventName => {
+              dropZone.addEventListener(eventName, () => dropZone.classList.add('active'));
+            });
+            ['dragleave', 'drop'].forEach(eventName => {
+              dropZone.addEventListener(eventName, () => dropZone.classList.remove('active'));
+            });
 
-          ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
-            dropZone.addEventListener(eventName, e => { e.preventDefault(); e.stopPropagation(); });
-          });
-          ['dragenter', 'dragover'].forEach(eventName => {
-            dropZone.addEventListener(eventName, () => dropZone.classList.add('active'));
-          });
-          ['dragleave', 'drop'].forEach(eventName => {
-            dropZone.addEventListener(eventName, () => dropZone.classList.remove('active'));
-          });
-
-          dropZone.addEventListener('drop', e => {
-            const chemId = e.dataTransfer.getData('text/plain');
-            addChemical(chemId);
-            dropZone.classList.remove('active');
-          });
+            dropZone.addEventListener('drop', e => {
+              const chemId = e.dataTransfer.getData('text/plain');
+              addChemical(chemId);
+              dropZone.classList.remove('active');
+            });
+          }
 
           function addChemical(chemId) {
             if (selectedChemicals.some(c => c.id === chemId)) return;
             if (selectedChemicals.length >= 3) {
-              showToast('Maximum 3 chemicals', 'warning');
+              if (window.VCL) window.VCL.showToast('Maximum 3 chemicals', 'warning');
               return;
             }
             const chem = chemicals.find(c => c.id === chemId);
@@ -831,45 +1578,42 @@
           }
 
           function updateUI() {
-            // Update displays
-            document.getElementById('previewVolume').textContent = selectedChemicals.length === 0 ? '0 mL' : `${selectedChemicals.length * 10} mL`;
-            document.getElementById('previewTemp').textContent = '25°C';
-            document.getElementById('previewColor').textContent = selectedChemicals.length === 0 ? 'Clear' : 'Mixed';
-            document.getElementById('previewPH').textContent = '7.0';
+            if (document.getElementById('previewVolume')) document.getElementById('previewVolume').textContent = selectedChemicals.length === 0 ? '0 mL' : `${selectedChemicals.length * 10} mL`;
+            if (document.getElementById('previewTemp')) document.getElementById('previewTemp').textContent = '25°C';
+            if (document.getElementById('previewColor')) document.getElementById('previewColor').textContent = selectedChemicals.length === 0 ? 'Clear' : 'Mixed';
+            if (document.getElementById('previewPH')) document.getElementById('previewPH').textContent = '7.0';
 
-            // Enable/disable buttons
             const hasChemicals = selectedChemicals.length > 0;
-            stirBtn.disabled = !hasChemicals;
-            heatBtn.disabled = !hasChemicals;
+            if (stirBtn) stirBtn.disabled = !hasChemicals;
+            if (heatBtn) heatBtn.disabled = !hasChemicals;
 
-            // Check reaction
             if (selectedChemicals.length >= 2) {
               const ids = selectedChemicals.map(c => c.id).sort().join('+');
               const reaction = reactions[ids];
               if (reaction) {
-                reactionSummary.hidden = false;
-                reactionContent.innerHTML = `
+                if (reactionSummary) reactionSummary.hidden = false;
+                if (reactionContent) reactionContent.innerHTML = `
                   <p style="font-weight: 600; margin-bottom: var(--space-2);">${reaction.title}</p>
                   <p style="font-family: var(--font-mono); font-size: var(--text-sm); margin-bottom: var(--space-3);">${reaction.equation}</p>
                   <p style="font-size: var(--text-sm); color: var(--color-700);">${reaction.observations.slice(0, 2).join('; ')}</p>
                   <p style="font-size: var(--text-xs); color: var(--color-error); margin-top: var(--space-2);">${reaction.safety}</p>
                 `;
               } else {
-                reactionSummary.hidden = true;
+                if (reactionSummary) reactionSummary.hidden = true;
               }
             } else {
-              reactionSummary.hidden = true;
+              if (reactionSummary) reactionSummary.hidden = true;
             }
           }
 
-          resetBtn.addEventListener('click', () => {
+          if (resetBtn) resetBtn.addEventListener('click', () => {
             selectedChemicals = [];
             updateUI();
-            showToast('Beaker cleared', 'success');
+            if (window.VCL) window.VCL.showToast('Beaker cleared', 'success');
           });
 
-          stirBtn.addEventListener('click', () => showToast('Mixture stirred', 'info'));
-          heatBtn.addEventListener('click', () => showToast('Heating started - be careful!', 'warning'));
+          if (stirBtn) stirBtn.addEventListener('click', () => { if (window.VCL) window.VCL.showToast('Mixture stirred', 'info'); });
+          if (heatBtn) heatBtn.addEventListener('click', () => { if (window.VCL) window.VCL.showToast('Heating started - be careful!', 'warning'); });
         })
         .catch(err => console.error('Preview init error:', err));
 
@@ -879,29 +1623,26 @@
         const b = parseInt(hex.slice(5, 7), 16);
         return (0.299 * r + 0.587 * g + 0.114 * b) / 255 > 0.5 ? '#333' : '#fff';
       }
+    }
 
-      // Board tabs
-      document.querySelectorAll('.board-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-          document.querySelectorAll('.board-tab').forEach(t => {
-            t.classList.remove('board-tab--active');
-            t.setAttribute('aria-selected', 'false');
-          });
-          document.querySelectorAll('.board-panel').forEach(p => p.hidden = true);
-          
-          tab.classList.add('board-tab--active');
-          tab.setAttribute('aria-selected', 'true');
-          document.getElementById('panel-' + tab.dataset.board).hidden = false;
-        });
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          if (window.VCL) window.VCL.state.navOpen = false;
+          const header = document.querySelector('.header');
+          const headerHeight = header ? header.offsetHeight : 0;
+          const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+          window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+          target.setAttribute('tabindex', '-1');
+          target.focus({ preventScroll: true });
+        }
       });
-    }
-
-    function showToast(message, type = 'info') {
-      if (window.VCL && window.VCL.showToast) {
-        window.VCL.showToast(message, type);
-      }
-    }
+    });
   </script>
 </body>
 </html>
-
