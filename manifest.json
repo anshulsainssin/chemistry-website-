@@ -1,0 +1,44 @@
+{
+  "name": "Virtual Chemistry Lab",
+  "short_name": "VCL",
+  "description": "Making Practical Chemistry Learning Accessible to Every Student in India. Free interactive chemistry experiments, reaction explorer, and curriculum-aligned content.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F7F6",
+  "theme_color": "#117A72",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "science"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Explore Chemistry",
+      "short_name": "Explorer",
+      "description": "Open the Chemistry Reaction Explorer",
+      "url": "/explore.html",
+      "icons": [{ "src": "assets/images/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Download App",
+      "short_name": "App",
+      "description": "Download the Android app",
+      "url": "/app.html",
+      "icons": [{ "src": "assets/images/logo.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Virtual Chemistry Lab - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://virtualchemistrylab.in/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
+
+# Disallow private/admin paths (none currently)
+# Disallow: /api/
+# Disallow: /admin/

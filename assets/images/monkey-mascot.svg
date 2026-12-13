@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="furGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A9743B"/>
+      <stop offset="100%" stop-color="#8A5A2B"/>
+    </linearGradient>
+    <linearGradient id="skinGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0C9A0"/>
+      <stop offset="100%" stop-color="#E8B98A"/>
+    </linearGradient>
+    <linearGradient id="goggleGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Tail -->
+  <path d="M170 110 C190 120, 160 150, 180 135" 
+        stroke="url(#furGradient)" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.9"/>
+  
+  <!-- Body -->
+  <ellipse cx="100" cy="135" rx="55" ry="60" fill="url(#furGradient)"/>
+  <ellipse cx="100" cy="155" rx="35" ry="40" fill="url(#skinGradient)" opacity="0.9"/>
+  
+  <!-- Arms -->
+  <circle cx="45" cy="145" r="20" fill="#A9743B"/>
+  <circle cx="155" cy="145" r="20" fill="#A9743B"/>
+  
+  <!-- Ears (behind head) -->
+  <circle cx="25" cy="55" r="22" fill="url(#furGradient)"/>
+  <circle cx="175" cy="55" r="22" fill="url(#furGradient)"/>
+  <circle cx="25" cy="55" r="12" fill="url(#skinGradient)"/>
+  <circle cx="175" cy="55" r="12" fill="url(#skinGradient)"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="80" r="50" fill="url(#furGradient)"/>
+  
+  <!-- Muzzle -->
+  <ellipse cx="100" cy="105" rx="30" ry="22" fill="url(#skinGradient)"/>
+  
+  <!-- Goggles strap -->
+  <path d="M15 65 Q50 45 100 45 Q150 45 185 65" 
+        stroke="#3B2412" stroke-width="10" stroke-linecap="round" fill="none"/>
+  
+  <!-- Goggle frames & glass -->
+  <g filter="url(#glow)">
+    <!-- Left goggle -->
+    <ellipse cx="72" cy="60" rx="24" ry="20" fill="none" stroke="#3B2412" stroke-width="4"/>
+    <ellipse cx="72" cy="60" rx="21" ry="17" fill="url(#goggleGlass)"/>
+    <ellipse cx="72" cy="60" rx="21" ry="17" fill="none" stroke="#117A72" stroke-width="2.5"/>
+    <!-- Left glint -->
+    <ellipse cx="65" cy="53" rx="5" ry="3.5" fill="white" opacity="0.9"/>
+    
+    <!-- Right goggle -->
+    <ellipse cx="128" cy="60" rx="24" ry="20" fill="none" stroke="#3B2412" stroke-width="4"/>
+    <ellipse cx="128" cy="60" rx="21" ry="17" fill="url(#goggleGlass)"/>
+    <ellipse cx="128" cy="60" rx="21" ry="17" fill="none" stroke="#117A72" stroke-width="2.5"/>
+    <!-- Right glint -->
+    <ellipse cx="121" cy="53" rx="5" ry="3.5" fill="white" opacity="0.9"/>
+  </g>
+  
+  <!-- Nose -->
+  <circle cx="94" cy="112" r="4" fill="#3B2412"/>
+  <circle cx="106" cy="112" r="4" fill="#3B2412"/>
+  
+  <!-- Mouth - friendly smile -->
+  <path d="M85 125 Q100 140 115 125" stroke="#3B2412" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M95 130 Q100 135 105 130" stroke="#7A3B2E" stroke-width="3" fill="none"/>
+  
+  <!-- Dr. Bandar label -->
+  <text x="100" y="185" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3B2412" opacity="0.8">Dr. Bandar</text>
+</svg>

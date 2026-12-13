@@ -1,0 +1,638 @@
+{
+  "chemicals": [
+    {
+      "id": "hcl",
+      "name": "Hydrochloric Acid",
+      "formula": "HCl",
+      "type": "acid",
+      "color": "#E0F2FE",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "A strong mineral acid, commonly used in labs. Corrosive to skin and eyes."
+    },
+    {
+      "id": "h2so4",
+      "name": "Sulfuric Acid",
+      "formula": "H₂SO₄",
+      "type": "acid",
+      "color": "#FEF3C7",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "Strong dehydrating agent. Causes severe burns. Add acid to water, never water to acid."
+    },
+    {
+      "id": "hno3",
+      "name": "Nitric Acid",
+      "formula": "HNO₃",
+      "type": "acid",
+      "color": "#FDE68A",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "Strong oxidizing acid. Reacts violently with organic materials."
+    },
+    {
+      "id": "naoh",
+      "name": "Sodium Hydroxide",
+      "formula": "NaOH",
+      "type": "base",
+      "color": "#E0F2FE",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "Strong base (caustic soda). Causes severe burns. Exothermic dissolution."
+    },
+    {
+      "id": "koh",
+      "name": "Potassium Hydroxide",
+      "formula": "KOH",
+      "type": "base",
+      "color": "#E0F2FE",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "Strong base (caustic potash). Similar hazards to NaOH."
+    },
+    {
+      "id": "nh4oh",
+      "name": "Ammonium Hydroxide",
+      "formula": "NH₄OH",
+      "type": "base",
+      "color": "#E0F2FE",
+      "icon": "🧪",
+      "hazard": "irritant",
+      "description": "Weak base solution of ammonia in water. Pungent odor."
+    },
+    {
+      "id": "nacl",
+      "name": "Sodium Chloride",
+      "formula": "NaCl",
+      "type": "salt",
+      "color": "#FFFFFF",
+      "icon": "🧂",
+      "hazard": "none",
+      "description": "Common table salt. Neutral salt, safe to handle."
+    },
+    {
+      "id": "caco3",
+      "name": "Calcium Carbonate",
+      "formula": "CaCO₃",
+      "type": "salt",
+      "color": "#FFFFFF",
+      "icon": "🪨",
+      "hazard": "none",
+      "description": "Limestone, chalk, marble. Reacts with acids to produce CO₂."
+    },
+    {
+      "id": "cuso4",
+      "name": "Copper(II) Sulfate",
+      "formula": "CuSO₄·5H₂O",
+      "type": "salt",
+      "color": "#BFDBFE",
+      "icon": "💎",
+      "hazard": "harmful",
+      "description": "Blue crystalline solid. Toxic if ingested. Irritant to skin/eyes."
+    },
+    {
+      "id": "feSO4",
+      "name": "Iron(II) Sulfate",
+      "formula": "FeSO₄·7H₂O",
+      "type": "salt",
+      "color": "#D1FAE5",
+      "icon": "💎",
+      "hazard": "harmful",
+      "description": "Green crystalline solid. Oxidizes to brown in air."
+    },
+    {
+      "id": "zn",
+      "name": "Zinc Metal",
+      "formula": "Zn",
+      "type": "metal",
+      "color": "#E5E7EB",
+      "icon": "⚙️",
+      "hazard": "none",
+      "description": "Bluish-white metal. Reacts with acids to produce H₂ gas."
+    },
+    {
+      "id": "mg",
+      "name": "Magnesium Metal",
+      "formula": "Mg",
+      "type": "metal",
+      "color": "#E5E7EB",
+      "icon": "⚙️",
+      "hazard": "flammable",
+      "description": "Light silvery metal. Burns with intense white flame. Use with caution."
+    },
+    {
+      "id": "fe",
+      "name": "Iron Metal",
+      "formula": "Fe",
+      "type": "metal",
+      "color": "#9CA3AF",
+      "icon": "⚙️",
+      "hazard": "none",
+      "description": "Grayish metal. Rusts in moist air. Reacts slowly with dilute acids."
+    },
+    {
+      "id": "cu",
+      "name": "Copper Metal",
+      "formula": "Cu",
+      "type": "metal",
+      "color": "#B45309",
+      "icon": "⚙️",
+      "hazard": "none",
+      "description": "Reddish-brown metal. Does not react with non-oxidizing acids."
+    },
+    {
+      "id": "al",
+      "name": "Aluminium Metal",
+      "formula": "Al",
+      "type": "metal",
+      "color": "#E5E7EB",
+      "icon": "⚙️",
+      "hazard": "none",
+      "description": "Silvery metal with protective oxide layer. Reacts with both acids and bases."
+    },
+    {
+      "id": "phenolphthalein",
+      "name": "Phenolphthalein Indicator",
+      "formula": "C₂₀H₁₄O₄",
+      "type": "indicator",
+      "color": "#FCE7F3",
+      "icon": "💧",
+      "hazard": "none",
+      "description": "Colorless in acid, pink in base (pH 8.2-10)."
+    },
+    {
+      "id": "methyl_orange",
+      "name": "Methyl Orange Indicator",
+      "formula": "C₁₄H₁₄N₃NaO₃S",
+      "type": "indicator",
+      "color": "#FEF3C7",
+      "icon": "💧",
+      "hazard": "none",
+      "description": "Red in acid, yellow in base (pH 3.1-4.4)."
+    },
+    {
+      "id": "bromothymol_blue",
+      "name": "Bromothymol Blue Indicator",
+      "formula": "C₂₇H₂₈Br₂O₅S",
+      "type": "indicator",
+      "color": "#DBEAFE",
+      "icon": "💧",
+      "hazard": "none",
+      "description": "Yellow in acid, blue in base (pH 6.0-7.6)."
+    },
+    {
+      "id": "litmus",
+      "name": "Litmus Solution",
+      "formula": "Mixture",
+      "type": "indicator",
+      "color": "#E0E7FF",
+      "icon": "💧",
+      "hazard": "none",
+      "description": "Red in acid, blue in base. Classic indicator from lichens."
+    },
+    {
+      "id": "ethanol",
+      "name": "Ethanol",
+      "formula": "C₂H₅OH",
+      "type": "organic",
+      "color": "#FEF3C7",
+      "icon": "🧴",
+      "hazard": "flammable",
+      "description": "Volatile flammable liquid. Keep away from ignition sources."
+    },
+    {
+      "id": "acetic_acid",
+      "name": "Acetic Acid (Vinegar)",
+      "formula": "CH₃COOH",
+      "type": "acid",
+      "color": "#FEF3C7",
+      "icon": "🧴",
+      "hazard": "irritant",
+      "description": "Weak organic acid. Vinegar is ~5-8% solution."
+    },
+    {
+      "id": "glucose",
+      "name": "Glucose",
+      "formula": "C₆H₁₂O₆",
+      "type": "organic",
+      "color": "#FFFFFF",
+      "icon": "🍬",
+      "hazard": "none",
+      "description": "Simple sugar. Reducing agent in Benedict's/Fehling's tests."
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "formula": "(C₆H₁₀O₅)ₙ",
+      "type": "organic",
+      "color": "#FFFFFF",
+      "icon": "🌰",
+      "hazard": "none",
+      "description": "Polysaccharide. Forms blue-black complex with iodine."
+    },
+    {
+      "id": "iodine",
+      "name": "Iodine Solution",
+      "formula": "I₂/KI",
+      "type": "other",
+      "color": "#E9D5FF",
+      "icon": "🧪",
+      "hazard": "irritant",
+      "description": "Brown solution. Starch test indicator. Stains skin/clothes."
+    },
+    {
+      "id": "benedict",
+      "name": "Benedict's Reagent",
+      "formula": "CuSO₄/Na₂CO₃",
+      "type": "other",
+      "color": "#BFDBFE",
+      "icon": "🧪",
+      "hazard": "harmful",
+      "description": "Blue solution. Tests for reducing sugars. Heats to brick-red precipitate."
+    },
+    {
+      "id": "fehling_a",
+      "name": "Fehling's Solution A",
+      "formula": "CuSO₄",
+      "type": "other",
+      "color": "#BFDBFE",
+      "icon": "🧪",
+      "hazard": "harmful",
+      "description": "Blue copper sulfate solution. Mix with B before use."
+    },
+    {
+      "id": "fehling_b",
+      "name": "Fehling's Solution B",
+      "formula": "NaOH/Rochelle salt",
+      "type": "other",
+      "color": "#FEF3C7",
+      "icon": "🧪",
+      "hazard": "corrosive",
+      "description": "Alkaline tartrate solution. Mix with A before use."
+    },
+    {
+      "id": "tollens",
+      "name": "Tollens' Reagent",
+      "formula": "[Ag(NH₃)₂]OH",
+      "type": "other",
+      "color": "#F0F0F0",
+      "icon": "🧪",
+      "hazard": "explosive",
+      "description": "Silver mirror test for aldehydes. Explosive when dry! Prepare fresh."
+    },
+    {
+      "id": "mno2",
+      "name": "Manganese Dioxide",
+      "formula": "MnO₂",
+      "type": "other",
+      "color": "#374151",
+      "icon": "🪨",
+      "hazard": "harmful",
+      "description": "Black powder. Catalyst for H₂O₂ decomposition. Oxidizing agent."
+    },
+    {
+      "id": "h2o2",
+      "name": "Hydrogen Peroxide",
+      "formula": "H₂O₂",
+      "type": "other",
+      "color": "#F0F0F0",
+      "icon": "🧴",
+      "hazard": "oxidizer",
+      "description": "Pale blue liquid. Decomposes to O₂ and water. Catalyzed by MnO₂."
+    },
+    {
+      "id": "kclo3",
+      "name": "Potassium Chlorate",
+      "formula": "KClO₃",
+      "type": "salt",
+      "color": "#FFFFFF",
+      "icon": "💎",
+      "hazard": "oxidizer",
+      "description": "White crystals. Strong oxidizer. Forms explosive mixtures with combustibles."
+    }
+  ],
+  "reactions": [
+    {
+      "id": "acid_base_hcl_naoh",
+      "reactants": ["hcl", "naoh"],
+      "type": "acid-base",
+      "title": "Neutralization: HCl + NaOH",
+      "equation": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+      "observations": [
+        "Temperature increases (exothermic reaction)",
+        "Solution becomes neutral (pH ~7)",
+        "No visible color change or gas evolution",
+        "Forms sodium chloride (table salt) in solution"
+      ],
+      "explanation": "Strong acid + strong base neutralization. H⁺ from HCl combines with OH⁻ from NaOH to form water. The reaction is highly exothermic.",
+      "safety": "Both reactants are corrosive. Wear goggles and gloves. Heat may cause splashing.",
+      "conditions": "Room temperature, aqueous solutions"
+    },
+    {
+      "id": "acid_base_h2so4_naoh",
+      "reactants": ["h2so4", "naoh"],
+      "type": "acid-base",
+      "title": "Neutralization: H₂SO₄ + NaOH",
+      "equation": "H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)",
+      "observations": [
+        "Significant temperature rise (strongly exothermic)",
+        "Solution becomes neutral",
+        "Forms sodium sulfate in solution"
+      ],
+      "explanation": "Diprotic acid requires 2 moles of base per mole of acid. Highly exothermic due to strong acid and strong base.",
+      "safety": "H₂SO₄ is a strong dehydrating agent. Add acid to water slowly. Wear full protection.",
+      "conditions": "Room temperature, aqueous solutions"
+    },
+    {
+      "id": "acid_carbonate_hcl_caco3",
+      "reactants": ["hcl", "caco3"],
+      "type": "acid-carbonate",
+      "title": "Acid + Carbonate: HCl + CaCO₃",
+      "equation": "2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + CO₂(g) + H₂O(l)",
+      "observations": [
+        "Vigorous effervescence (bubbles of CO₂ gas)",
+        "Solid CaCO₃ gradually dissolves",
+        "Solution becomes clear as reaction completes",
+        "Gas turns limewater milky (confirms CO₂)"
+      ],
+      "explanation": "Acid reacts with carbonate to produce carbon dioxide gas, water, and a salt. The effervescence is characteristic of carbonate reactions.",
+      "safety": "HCl is corrosive. CO₂ gas can displace oxygen in confined spaces. Ensure ventilation.",
+      "conditions": "Room temperature, dilute acid"
+    },
+    {
+      "id": "acid_carbonate_h2so4_caco3",
+      "reactants": ["h2so4", "caco3"],
+      "type": "acid-carbonate",
+      "title": "Acid + Carbonate: H₂SO₄ + CaCO₃",
+      "equation": "H₂SO₄(aq) + CaCO₃(s) → CaSO₄(s) + CO₂(g) + H₂O(l)",
+      "observations": [
+        "Effervescence (CO₂ gas)",
+        "Reaction slows as insoluble CaSO₄ coats the solid",
+        "White precipitate of calcium sulfate forms",
+        "Less vigorous than with HCl due to coating"
+      ],
+      "explanation": "Similar to HCl reaction, but calcium sulfate is sparingly soluble and coats the remaining CaCO₃, slowing the reaction.",
+      "safety": "H₂SO₄ is highly corrosive and dehydrating. Handle with extreme care.",
+      "conditions": "Room temperature, dilute acid"
+    },
+    {
+      "id": "acid_metal_hcl_zn",
+      "reactants": ["hcl", "zn"],
+      "type": "acid-metal",
+      "title": "Acid + Metal: HCl + Zn",
+      "equation": "2HCl(aq) + Zn(s) → ZnCl₂(aq) + H₂(g)",
+      "observations": [
+        "Steady stream of bubbles (H₂ gas) from metal surface",
+        "Zinc gradually dissolves",
+        "Solution remains colorless",
+        "Pop test: H₂ gas burns with 'pop' sound"
+      ],
+      "explanation": "Metal displaces hydrogen from acid. Zinc is more reactive than hydrogen, so it displaces H₂ gas. Rate depends on acid concentration and temperature.",
+      "safety": "HCl is corrosive. H₂ gas is flammable and explosive in air (4-75%). No open flames. Ensure ventilation.",
+      "conditions": "Room temperature, dilute acid"
+    },
+    {
+      "id": "acid_metal_h2so4_zn",
+      "reactants": ["h2so4", "zn"],
+      "type": "acid-metal",
+      "title": "Acid + Metal: H₂SO₄ + Zn",
+      "equation": "H₂SO₄(aq) + Zn(s) → ZnSO₄(aq) + H₂(g)",
+      "observations": [
+        "Hydrogen gas evolution",
+        "Zinc dissolves forming colorless ZnSO₄ solution",
+        "Reaction rate increases with acid concentration"
+      ],
+      "explanation": "Similar to HCl reaction. Dilute H₂SO₄ behaves like a typical acid with reactive metals. Concentrated H₂SO₄ acts as oxidizer producing SO₂ instead.",
+      "safety": "Dilute H₂SO₄ is corrosive. H₂ gas is flammable. Concentrated H₂SO₄ requires extreme caution.",
+      "conditions": "Dilute acid, room temperature"
+    },
+    {
+      "id": "acid_metal_hcl_mg",
+      "reactants": ["hcl", "mg"],
+      "type": "acid-metal",
+      "title": "Acid + Metal: HCl + Mg",
+      "equation": "2HCl(aq) + Mg(s) → MgCl₂(aq) + H₂(g)",
+      "observations": [
+        "Rapid, vigorous bubbling (H₂ gas)",
+        "Magnesium disappears quickly",
+        "Solution gets warm",
+        "Much faster than with Zn due to Mg's higher reactivity"
+      ],
+      "explanation": "Magnesium is more reactive than zinc, so reaction is faster and more exothermic. Rate increases with acid concentration and temperature.",
+      "safety": "HCl is corrosive. H₂ gas is highly flammable. Reaction can be vigorous - use appropriate quantities.",
+      "conditions": "Room temperature, dilute acid"
+    },
+    {
+      "id": "displacement_cuso4_zn",
+      "reactants": ["cuso4", "zn"],
+      "type": "displacement",
+      "title": "Displacement: CuSO₄ + Zn",
+      "equation": "CuSO₄(aq) + Zn(s) → ZnSO₄(aq) + Cu(s)",
+      "observations": [
+        "Blue solution gradually becomes colorless",
+        "Reddish-brown copper metal deposits on zinc",
+        "Zinc metal appears coated with brown solid",
+        "Temperature increases slightly"
+      ],
+      "explanation": "Zinc is more reactive than copper, so it displaces copper from its salt solution. The blue Cu²⁺ ions are replaced by colorless Zn²⁺ ions.",
+      "safety": "CuSO₄ is harmful if ingested and irritant. Wear gloves. Wash hands after.",
+      "conditions": "Room temperature, aqueous CuSO₄"
+    },
+    {
+      "id": "displacement_cuso4_fe",
+      "reactants": ["cuso4", "fe"],
+      "type": "displacement",
+      "title": "Displacement: CuSO₄ + Fe",
+      "equation": "CuSO₄(aq) + Fe(s) → FeSO₄(aq) + Cu(s)",
+      "observations": [
+        "Blue solution turns light green (Fe²⁺)",
+        "Reddish copper deposits on iron surface",
+        "Reaction slower than with zinc"
+      ],
+      "explanation": "Iron displaces copper from solution. Fe²⁺ ions give pale green color. Iron is less reactive than zinc, so reaction is slower.",
+      "safety": "CuSO₄ is harmful. Wear gloves and goggles.",
+      "conditions": "Room temperature, aqueous CuSO₄"
+    },
+    {
+      "id": "decomposition_h2o2_mno2",
+      "reactants": ["h2o2", "mno2"],
+      "type": "decomposition",
+      "title": "Catalytic Decomposition: H₂O₂ + MnO₂",
+      "equation": "2H₂O₂(aq) → 2H₂O(l) + O₂(g)  (catalyzed by MnO₂)",
+      "observations": [
+        "Rapid bubbling of oxygen gas",
+        "Black MnO₂ remains unchanged (catalyst)",
+        "Solution may warm up",
+        "Glowing splint relights in the gas (confirms O₂)"
+      ],
+      "explanation": "Manganese dioxide catalyzes the decomposition of hydrogen peroxide. The catalyst is not consumed. Oxygen gas evolution is rapid.",
+      "safety": "H₂O₂ is an oxidizer. O₂ supports combustion. No open flames. MnO₂ is harmful if inhaled as dust.",
+      "conditions": "Room temperature, 3-6% H₂O₂ solution"
+    },
+    {
+      "id": "precipitation_nacl_agno3",
+      "reactants": ["nacl", "cuso4"],
+      "type": "precipitation",
+      "title": "Note: NaCl + CuSO₄",
+      "equation": "No reaction - all ions remain in solution",
+      "observations": [
+        "Blue solution remains blue",
+        "No precipitate forms",
+        "All ions (Na⁺, Cl⁻, Cu²⁺, SO₄²⁻) remain soluble"
+      ],
+      "explanation": "Both NaCl and CuSO₄ are soluble salts. No insoluble product forms. This demonstrates that not all salt combinations react.",
+      "safety": "CuSO₄ is harmful. Standard lab precautions.",
+      "conditions": "Aqueous solutions, room temperature"
+    },
+    {
+      "id": "indicator_phenolphthalein_naoh",
+      "reactants": ["phenolphthalein", "naoh"],
+      "type": "indicator",
+      "title": "Indicator Test: Phenolphthalein + NaOH",
+      "equation": "No chemical reaction - color change only",
+      "observations": [
+        "Colorless solution turns deep pink/magenta",
+        "Color intensity increases with pH",
+        "Reversible - adding acid makes it colorless again"
+      ],
+      "explanation": "Phenolphthalein is a pH indicator. In basic solutions (pH > 8.2), it ionizes to form a pink-colored anion. Colorless in acidic/neutral solutions.",
+      "safety": "NaOH is corrosive. Indicator is safe in dilute amounts.",
+      "conditions": "Aqueous solution, few drops of indicator"
+    },
+    {
+      "id": "indicator_methyl_orange_hcl",
+      "reactants": ["methyl_orange", "hcl"],
+      "type": "indicator",
+      "title": "Indicator Test: Methyl Orange + HCl",
+      "equation": "No chemical reaction - color change only",
+      "observations": [
+        "Yellow/orange solution turns red",
+        "Color change occurs at pH ~3.1-4.4",
+        "Reversible with base"
+      ],
+      "explanation": "Methyl orange is red in acidic solutions (pH < 3.1) and yellow in basic solutions (pH > 4.4). Transition range is 3.1-4.4.",
+      "safety": "HCl is corrosive. Indicator is safe in dilute amounts.",
+      "conditions": "Aqueous solution, few drops of indicator"
+    },
+    {
+      "id": "starch_iodine",
+      "reactants": ["starch", "iodine"],
+      "type": "organic-test",
+      "title": "Starch Test: Starch + Iodine",
+      "equation": "Starch + I₂ → Starch-Iodine complex (blue-black)",
+      "observations": [
+        "Brown iodine solution turns intense blue-black",
+        "Characteristic color confirms starch presence",
+        "Color disappears on heating, returns on cooling"
+      ],
+      "explanation": "Iodine molecules fit inside the helical structure of amylose (starch component), forming a charge-transfer complex that absorbs light differently, giving blue-black color.",
+      "safety": "Iodine solution stains skin and clothes. Irritant. Wear gloves.",
+      "conditions": "Aqueous solution, room temperature"
+    },
+    {
+      "id": "glucose_benedict",
+      "reactants": ["glucose", "benedict"],
+      "type": "organic-test",
+      "title": "Reducing Sugar Test: Glucose + Benedict's",
+      "equation": "Glucose + 2Cu²⁺ + 4OH⁻ → Gluconate + Cu₂O(s) + 2H₂O",
+      "observations": [
+        "Blue solution → green → yellow → orange → brick-red precipitate",
+        "Color progression indicates sugar concentration",
+        "Brick-red Cu₂O precipitate confirms reducing sugar",
+        "Requires heating in water bath"
+      ],
+      "explanation": "Glucose (reducing sugar) reduces Cu²⁺ to Cu⁺ (copper(I) oxide) in alkaline conditions. The color change sequence indicates concentration. Non-reducing sugars (e.g., sucrose) give negative result unless hydrolyzed first.",
+      "safety": "Benedict's reagent contains CuSO₄ (harmful) and Na₂CO₃ (irritant). Hot water bath hazard. Wear goggles.",
+      "conditions": "Heat in boiling water bath for 3-5 minutes"
+    },
+    {
+      "id": "ethanol_oxidation",
+      "reactants": ["ethanol", "kclo3"],
+      "type": "organic-test",
+      "title": "Note: Ethanol + Oxidizers",
+      "equation": "C₂H₅OH + oxidizers → various products (not a standard test)",
+      "observations": [
+        "Ethanol is flammable - keep away from strong oxidizers",
+        "No standard qualitative test combines these directly",
+        "Oxidation of ethanol typically uses acidified K₂Cr₂O₇ or KMnO₄"
+      ],
+      "explanation": "This combination is NOT a standard test. Ethanol + strong oxidizers can be dangerous. Proper oxidation tests use specific reagents under controlled conditions.",
+      "safety": "Ethanol is highly flammable. KClO₃ is a strong oxidizer. Mixture can be explosive. DO NOT MIX.",
+      "conditions": "DO NOT PERFORM - safety hazard"
+    },
+    {
+      "id": "tollens_glucose",
+      "reactants": ["tollens", "glucose"],
+      "type": "organic-test",
+      "title": "Aldehyde Test: Tollens' + Glucose",
+      "equation": "R-CHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → R-COO⁻ + 2Ag(s) + 4NH₃ + 2H₂O",
+      "observations": [
+        "Colorless solution develops silver mirror on glass",
+        "Black precipitate may form if not clean",
+        "Confirms presence of aldehyde group (-CHO)",
+        "Glucose has free aldehyde group (reducing sugar)"
+      ],
+      "explanation": "Tollens' reagent contains diamminesilver(I) ion. Aldehydes reduce Ag⁺ to metallic silver, forming a mirror. Ketones do not react (except α-hydroxy ketones).",
+      "safety": "Tollens' reagent is explosive when dry! Prepare fresh, use immediately, discard after use. Add dilute acid to destroy unused reagent. Silver nitrate is corrosive.",
+      "conditions": "Warm gently in water bath, freshly prepared reagent"
+    },
+    {
+      "id": "double_displacement_nacl_agno3",
+      "reactants": ["nacl", "cuso4"],
+      "type": "double-displacement",
+      "title": "Note: Double Displacement Examples",
+      "equation": "General: AB + CD → AD + CB",
+      "observations": [
+        "Double displacement requires formation of precipitate, gas, or weak electrolyte",
+        "NaCl + CuSO₄ → no reaction (all products soluble)",
+        "Example with precipitate: BaCl₂ + Na₂SO₄ → BaSO₄(s) + 2NaCl",
+        "Example with gas: Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O"
+      ],
+      "explanation": "Double displacement reactions occur in aqueous solutions when ions exchange partners. Reaction proceeds if a precipitate (insoluble salt), gas, or weak electrolyte (water) forms.",
+      "safety": "Depends on specific reactants. Follow individual chemical safety guidelines.",
+      "conditions": "Aqueous solutions, room temperature"
+    }
+  ],
+  "safetyRules": [
+    {
+      "hazard": "corrosive",
+      "message": "🧪 Corrosive! Wear goggles, gloves, and lab coat. Add acid to water, never water to acid. Rinse spills immediately with plenty of water.",
+      "icon": "⚠️"
+    },
+    {
+      "hazard": "flammable",
+      "message": "🔥 Flammable! Keep away from heat, sparks, and open flames. Use in well-ventilated area. Store in flammable storage cabinet.",
+      "icon": "🔥"
+    },
+    {
+      "hazard": "oxidizer",
+      "message": "⚡ Oxidizer! Can cause or intensify fire. Keep away from flammable materials. Store separately from organics and reducers.",
+      "icon": "⚡"
+    },
+    {
+      "hazard": "toxic",
+      "message": "☠️ Toxic! Avoid ingestion, inhalation, and skin contact. Use in fume hood. Wear appropriate PPE. Wash hands thoroughly after use.",
+      "icon": "☠️"
+    },
+    {
+      "hazard": "harmful",
+      "message": "⚠️ Harmful! May cause irritation or health effects with prolonged exposure. Wear gloves and goggles. Avoid dust formation.",
+      "icon": "⚠️"
+    },
+    {
+      "hazard": "irritant",
+      "message": "😷 Irritant! May cause eye, skin, or respiratory irritation. Wear goggles and gloves. Ensure good ventilation.",
+      "icon": "😷"
+    },
+    {
+      "hazard": "explosive",
+      "message": "💥 Explosive when dry! Prepare fresh, use immediately, dispose of excess safely. Never store dry. Handle with extreme caution.",
+      "icon": "💥"
+    },
+    {
+      "hazard": "none",
+      "message": "✅ Low hazard. Standard lab practices apply. Wear basic PPE (goggles, closed shoes). No special storage needed.",
+      "icon": "✅"
+    }
+  ]
+}

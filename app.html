@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Virtual Chemistry Lab Android App - Free download. Virtual experiments, curriculum-aligned notes, PYQs, reaction explorer, progress tracking for CBSE, ICSE, and State Boards Classes 9-12.">
+  <meta name="keywords" content="chemistry app, android, virtual lab, education, free download, CBSE, ICSE, state boards">
+  <meta property="og:title" content="Virtual Chemistry Lab - Android App">
+  <meta property="og:description" content="Free Android app for interactive chemistry learning. Virtual experiments, notes, PYQs, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <title>Android App - Virtual Chemistry Lab</title>
+  <link rel="preload" href="assets/css/main.css" as="style">
+  <link rel="preload" href="assets/js/main.js" as="script">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+  <meta name="theme-color" content="#117A72">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="nav__logo" aria-label="Virtual Chemistry Lab - Home">
+        <img class="nav__logo-icon" src="assets/images/logo.png" alt="" width="36" height="36" decoding="async">
+        <span class="nav__logo-text">Virtual Chemistry Lab</span>
+      </a>
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="index.html" class="nav__link" data-page="home">Home</a></li>
+        <li><a href="explore.html" class="nav__link" data-page="explore">Explore Chemistry</a></li>
+        <li><a href="app.html" class="nav__link nav__link--active" data-page="app" aria-current="page">Our App</a></li>
+        <li><a href="boards.html" class="nav__link" data-page="boards">Education Boards</a></li>
+        <li><a href="about.html" class="nav__link" data-page="about">About Us</a></li>
+        <li><a href="faq.html" class="nav__link" data-page="faq">FAQs</a></li>
+        <li><a href="feedback.html" class="nav__link" data-page="feedback">Feedback</a></li>
+        <li><a href="contact.html" class="nav__link" data-page="contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="btn btn--ghost nav__lang-toggle" id="langToggle" aria-label="Toggle language" aria-pressed="false">
+          <span class="lang-current" data-en="EN" data-hi="हि">EN</span>
+        </button>
+        <button class="btn btn--ghost nav__theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span class="hamburger" aria-hidden="true"></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <h1 class="page-header__title" id="page-title">Our Android Application</h1>
+        <p class="page-header__desc">The complete Virtual Chemistry Lab experience on your Android device — offline, bilingual, and completely free.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="app-showcase-title">
+      <div class="container">
+        <div class="app-showcase__layout">
+          <div class="app-showcase__visual">
+            <div class="app-showcase__phone">
+              <div class="app-showcase__phone-frame">
+                <div class="app-showcase__phone-screen">
+                  <div class="app-showcase__phone-content">
+                    <div class="app-showcase__phone-header">
+                      <span class="app-showcase__phone-dot" style="background: var(--color-primary);"></span>
+                      <span class="app-showcase__phone-dot"></span>
+                      <span class="app-showcase__phone-dot"></span>
+                    </div>
+                    <img class="app-showcase__phone-logo" src="assets/images/logo.png" alt="" width="80" height="80">
+                    <p class="app-showcase__phone-tagline">Making Practical Chemistry Learning Accessible</p>
+                    <div style="margin-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); width: 100%; max-width: 200px;">
+                      <button class="btn btn--primary btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Virtual Practicals</button>
+                      <button class="btn btn--secondary btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Reaction Explorer</button>
+                      <button class="btn btn--outline btn--sm" style="font-size: var(--text-xs); padding: var(--space-2) var(--space-3);">Notes & PYQs</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2 id="app-showcase-title" style="margin-bottom: var(--space-6);">Everything You Need in One App</h2>
+            <p style="color: var(--color-600); margin-bottom: var(--space-8); font-size: var(--text-lg);">Designed for Indian students — works offline, supports Hindi & English, aligned with your curriculum.</p>
+            <div class="app-showcase__features">
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Virtual Practicals</h4>
+                  <p class="app-feature__desc">Guided step-by-step simulations of CBSE/NCERT practical experiments — titrations, salt analysis, organic tests, and more with realistic visuals and observations.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Chemistry Reaction Explorer</h4>
+                  <p class="app-feature__desc">Free-form sandbox — mix any chemicals and see reactions with balanced equations, observations, and safety guidance from Dr. Bandar.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Curriculum-Aligned Content</h4>
+                  <p class="app-feature__desc">Chapter-wise notes, important formulas, concept explanations, and previous year questions for CBSE, ICSE, and major State Boards (Classes 9-12).</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Progress Tracking & Focus Mode</h4>
+                  <p class="app-feature__desc">Personalized study paths, revision queues, Pomodoro focus timer, learning analytics, and streak tracking to build consistent study habits.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">Offline-First & Bilingual</h4>
+                  <p class="app-feature__desc">Full offline access after first sync. Complete English/Hindi interface with bilingual search. No internet needed for core features.</p>
+                </div>
+              </article>
+              <article class="app-feature">
+                <div class="app-feature__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+                <div class="app-feature__text">
+                  <h4 class="app-feature__title">100% Free Forever</h4>
+                  <p class="app-feature__desc">No subscriptions, no ads, no premium features locked behind paywalls. Every experiment, note, and tool — completely free for all students.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--color-50);" aria-labelledby="screenshots-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-header__title" id="screenshots-title">App Screenshots</h2>
+          <p class="section-header__description">Preview the app interface — clean, intuitive, and designed for learning</p>
+        </header>
+        <div class="grid grid--3" style="gap: var(--space-4);">
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Home Screen</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Dashboard</strong> — Personalized study path, progress rings, recent activity, focus mode timer</div>
+          </article>
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Virtual Lab</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Guided Practicals</strong> — Step-by-step simulations with instructions, observations, and safety tips</div>
+          </article>
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Reaction Explorer</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Free-form Sandbox</strong> — Drag chemicals, see reactions, get balanced equations and safety info</div>
+          </article>
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Notes & PYQs</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Study Content</strong> — Chapter-wise notes, formulas, previous year questions, concept videos</div>
+          </article>
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Progress Tracking</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Analytics</strong> — Chapter completion, topic mastery, revision queue, streak counter</div>
+          </article>
+          <article class="card" style="aspect-ratio: 9/16; display: flex; flex-direction: column; overflow: hidden;">
+            <div style="flex: 1; background: var(--color-100); display: flex; align-items: center; justify-content: center; color: var(--color-400); font-size: var(--text-sm);">Settings</div>
+            <div style="padding: var(--space-3); border-top: 1px solid var(--color-200);"><strong>Customization</strong> — Language toggle, theme, notifications, data management, offline sync</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="download-title">
+      <div class="container">
+        <div class="card" style="max-width: 800px; margin: 0 auto; padding: var(--space-12); text-align: center; background: linear-gradient(135deg, var(--color-primary-soft) 0%, var(--color-accent-soft) 100%); border: 1px solid var(--color-primary);">
+          <h2 id="download-title" style="margin-bottom: var(--space-4);">Download Virtual Chemistry Lab</h2>
+          <p style="color: var(--color-600); margin-bottom: var(--space-8); max-width: 600px; margin-left: auto; margin-right: auto;">Available on Android 7.0+. Completely free, no ads, no in-app purchases. Works offline after initial setup.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center;">
+            <a href="#" class="btn btn--primary btn--lg" style="background: var(--color-primary); color: var(--color-white);" aria-label="Download from Google Play Store (link to be added)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.545,10.239v3.821h5.445c-0.712,2.315-2.647,3.972-5.445,3.972c-3.327,0-6.043-2.691-6.043-6.009c0-3.317,2.716-6.009,6.043-6.009c1.498,0,2.866,0.539,3.839,1.437l2.627-2.627C17.376,3.168,15.112,2,12.545,2C7.378,2,3.189,6.213,3.189,11.413c0,5.198,4.189,9.413,9.355,9.413c5.238,0,9.176-3.635,9.176-8.764h-3.338c0,3.071-2.167,5.163-5.203,5.163c-2.859,0-4.977-2.144-4.977-5.049c0-3.038,2.34-5.031,5.191-5.031c1.463,0,2.773,0.532,3.735,1.396L17.83,1.761C15.991,0.638,13.78,0,11.384,0C6.238,0,2.061,4.187,2.061,9.368c0,5.175,4.177,9.368,9.333,9.368c4.784,0,8.123-2.634,8.123-6.538c0-2.011-0.778-3.642-2.069-4.803l-2.076,2.076C15.055,9.743,13.901,10.239,12.545,10.239z"/></svg>
+              <span>Get it on Google Play</span>
+            </a>
+            <a href="#" class="btn btn--outline btn--lg" aria-label="Download APK directly (link to be added)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span>Direct APK Download</span>
+            </a>
+          </div>
+          <p style="margin-top: var(--space-6); font-size: var(--text-sm); color: var(--color-500);">Google Play link and direct APK download will be available upon app publication. <a href="feedback.html" style="color: var(--color-primary);">Notify me when available</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--color-50);" aria-labelledby="tech-specs-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-header__title" id="tech-specs-title">Technical Specifications</h2>
+        </header>
+        <div class="grid grid--2" style="max-width: 800px; margin: 0 auto;">
+          <div class="card">
+            <h3 style="margin-bottom: var(--space-4);">Requirements</h3>
+            <ul style="line-height: var(--leading-relaxed); color: var(--color-600); padding-left: var(--space-6);">
+              <li>Android 7.0 (Nougat) or higher</li>
+              <li>Minimum 200 MB free storage</li>
+              <li>RAM: 2 GB recommended</li>
+              <li>Internet for initial sync & updates</li>
+              <li>Works fully offline after setup</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom: var(--space-4);">App Details</h3>
+            <ul style="line-height: var(--leading-relaxed); color: var(--color-600); padding-left: var(--space-6);">
+              <li>Version: 1.0.1 (Build 2)</li>
+              <li>Size: ~85 MB (varies by device)</li>
+              <li>Languages: English, Hindi</li>
+              <li>Content: CBSE, ICSE, 7+ State Boards</li>
+              <li>License: Free for educational use</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--color-primary); color: var(--color-white); text-align: center;" aria-labelledby="teacher-title">
+      <div class="container">
+        <h2 id="teacher-title" style="margin-bottom: var(--space-4);">For Teachers & Schools</h2>
+        <p style="color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto var(--space-8);">Virtual Chemistry Lab is designed to support classroom teaching. Use it for demonstrations, flipped classroom models, or as a supplement when lab access is limited.</p>
+        <a href="contact.html" class="btn btn--secondary btn--lg" style="border-color: var(--color-white); color: var(--color-white);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Contact for Institutional Access</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Virtual Chemistry Lab - Home"><img class="footer__logo-icon" src="assets/images/logo.png" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="footer__logo-text">Virtual Chemistry Lab</span></a>
+          <p class="footer__tagline">Making Practical Chemistry Learning Accessible to Every Student in India.</p>
+          <div class="footer__social"><a href="https://instagram.com" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4z"/></svg></a><a href="https://youtube.com" class="footer__social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__nav-group"><h4 class="footer__nav-title">Platform</h4><ul class="footer__nav-list"><li><a href="index.html">Home</a></li><li><a href="explore.html">Explore Chemistry</a></li><li><a href="app.html">Download App</a></li><li><a href="boards.html">Education Boards</a></li></ul></div>
+          <div class="footer__nav-group"><h4 class="footer__nav-title">Learn</h4><ul class="footer__nav-list"><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQs</a></li><li><a href="feedback.html">Feedback</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+          <div class="footer__nav-group"><h4 class="footer__nav-title">Legal</h4><ul class="footer__nav-list"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms & Conditions</a></li></ul></div>
+        </nav>
+      </div>
+      <div class="footer__bottom"><p class="footer__copyright">© <span id="footerYear">2025</span> Virtual Chemistry Lab. All content verified from NCERT & official curriculum documents.</p><p class="footer__disclaimer">Virtual simulations supplement but do not replace real laboratory work under qualified teacher supervision.</p></div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-label="Notifications"></div>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
