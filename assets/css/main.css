@@ -5,49 +5,49 @@
 
 /* CSS Custom Properties */
 :root {
-  /* ===== WARM YELLOW/WHITE LIGHT MODE PALETTE ===== */
-  /* Primary - Warm Golden Yellow */
-  --color-primary: #D4A800;
-  --color-primary-light: #E8C000;
-  --color-primary-dark: #B89000;
-  --color-primary-soft: #FFFBE6;
-  --color-primary-glow: rgba(212, 168, 0, 0.35);
+  /* ===== MODERN PROFESSIONAL PALETTE (Indigo/Teal/Emerald) ===== */
+  /* Primary - Modern Indigo */
+  --color-primary: #4F46E5;
+  --color-primary-light: #6366F1;
+  --color-primary-dark: #4338CA;
+  --color-primary-soft: #EEF2FF;
+  --color-primary-glow: rgba(79, 70, 229, 0.35);
 
-  /* Accent - Warm Amber */
-  --color-accent: #E8A000;
-  --color-accent-light: #F0B800;
-  --color-accent-dark: #C89000;
-  --color-accent-soft: #FFF8E1;
+  /* Accent - Emerald Green */
+  --color-accent: #10B981;
+  --color-accent-light: #34D399;
+  --color-accent-dark: #059669;
+  --color-accent-soft: #ECFDF5;
 
-  /* Accent - Soft Orange */
-  --color-cyan: #F0A500;
-  --color-cyan-light: #F5B800;
-  --color-cyan-dark: #D49000;
-  --color-cyan-soft: #FFF3E0;
+  /* Accent - Teal */
+  --color-cyan: #14B8A6;
+  --color-cyan-light: #2DD4BF;
+  --color-cyan-dark: #0D9488;
+  --color-cyan-soft: #F0FDFA;
 
   /* Semantic Colors */
-  --color-success: #2E7D32;
-  --color-success-soft: #E8F5E9;
-  --color-warning: #D4A800;
-  --color-warning-soft: #FFFBE6;
-  --color-error: #C62828;
-  --color-error-soft: #FBE9E7;
-  --color-info: #F0A500;
-  --color-info-soft: #FFF3E0;
+  --color-success: #10B981;
+  --color-success-soft: #ECFDF5;
+  --color-warning: #F59E0B;
+  --color-warning-soft: #FFFBEB;
+  --color-error: #EF4444;
+  --color-error-soft: #FEF2F2;
+  --color-info: #06B6D4;
+  --color-info-soft: #ECFEFF;
 
-  /* Neutral Colors - Warm Light Mode */
+  /* Neutral Colors - Clean Modern Light Mode */
   --color-white: #FFFFFF;
-  --color-50: #FFFEF7;      /* Warm off-white */
-  --color-100: #FFFDF0;
-  --color-200: #FFF9E0;
-  --color-300: #FFF5C0;
-  --color-400: #FFE080;
-  --color-500: #E0C060;
-  --color-600: #C0A040;
-  --color-700: #A08030;
-  --color-800: #806020;
-  --color-900: #604818;
-  --color-950: #403010;
+  --color-50: #F8FAFC;      /* Off-white background */
+  --color-100: #F1F5F9;
+  --color-200: #E2E8F0;
+  --color-300: #CBD5E1;
+  --color-400: #94A3B8;
+  --color-500: #64748B;
+  --color-600: #475569;
+  --color-700: #334155;
+  --color-800: #1E293B;
+  --color-900: #0F172A;
+  --color-950: #020617;
 
   /* Typography */
   --font-display: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -145,82 +145,82 @@
 /* Dark Mode */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    /* Primary - Warm Golden Yellow (for dark mode) */
-    --color-primary: #FFD600;
-    --color-primary-light: #FFE000;
-    --color-primary-dark: #E6C000;
-    --color-primary-soft: #3D3600;
-    --color-primary-glow: rgba(255, 214, 0, 0.4);
+    /* Primary - Modern Indigo (dark mode) */
+    --color-primary: #818CF8;
+    --color-primary-light: #A5B4FC;
+    --color-primary-dark: #6366F1;
+    --color-primary-soft: #1E1B4B;
+    --color-primary-glow: rgba(129, 140, 248, 0.4);
 
-    /* Accent - Warm Amber */
-    --color-accent: #FFB300;
-    --color-accent-light: #FFC400;
-    --color-accent-dark: #FFA000;
-    --color-accent-soft: #3D2E00;
+    /* Accent - Emerald Green */
+    --color-accent: #34D399;
+    --color-accent-light: #6EE7B7;
+    --color-accent-dark: #10B981;
+    --color-accent-soft: #064E3B;
 
-    /* Accent - Soft Orange */
-    --color-cyan: #FFC400;
-    --color-cyan-light: #FFD000;
-    --color-cyan-dark: #FFB300;
-    --color-cyan-soft: #3D3000;
+    /* Accent - Teal */
+    --color-cyan: #2DD4BF;
+    --color-cyan-light: #5EEAD4;
+    --color-cyan-dark: #14B8A6;
+    --color-cyan-soft: #134E4A;
 
     /* Semantic Colors */
-    --color-success: #66BB6A;
-    --color-success-soft: #1B3A1D;
-    --color-warning: #FFD600;
-    --color-warning-soft: #3D3600;
-    --color-error: #EF5350;
-    --color-error-soft: #3D1A1A;
-    --color-info: #FFC400;
-    --color-info-soft: #3D3000;
+    --color-success: #34D399;
+    --color-success-soft: #064E3B;
+    --color-warning: #FBBF24;
+    --color-warning-soft: #422006;
+    --color-error: #F87171;
+    --color-error-soft: #450A0A;
+    --color-info: #22D3EE;
+    --color-info-soft: #164E63;
 
-    /* Neutral Colors - Warm Dark Mode */
-    --color-white: #2A2510;
-    --color-50: #1A1508;
-    --color-100: #2A2510;
-    --color-200: #3D3518;
-    --color-300: #5C5020;
-    --color-400: #807030;
-    --color-500: #A09040;
-    --color-600: #C0B050;
-    --color-700: #E0D060;
-    --color-800: #F0E8A0;
-    --color-900: #F8F0C0;
-    --color-950: #FEF8E0;
+    /* Neutral Colors - Clean Dark Mode */
+    --color-white: #0F172A;
+    --color-50: #020617;
+    --color-100: #0F172A;
+    --color-200: #1E293B;
+    --color-300: #334155;
+    --color-400: #475569;
+    --color-500: #64748B;
+    --color-600: #94A3B8;
+    --color-700: #CBD5E1;
+    --color-800: #E2E8F0;
+    --color-900: #F1F5F9;
+    --color-950: #F8FAFC;
 
     --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
     --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4), 0 2px 4px rgba(0, 0, 0, 0.3);
     --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.45), 0 4px 8px rgba(0, 0, 0, 0.3);
     --shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.5), 0 8px 16px rgba(0, 0, 0, 0.35);
-    --shadow-glow: 0 0 30px rgba(255, 214, 0, 0.4);
-    --shadow-glow-lg: 0 0 60px rgba(255, 214, 0, 0.3);
+    --shadow-glow: 0 0 30px rgba(129, 140, 248, 0.4);
+    --shadow-glow-lg: 0 0 60px rgba(129, 140, 248, 0.3);
 
-    --gradient-hero: linear-gradient(135deg, #1A1508 0%, #2A2510 50%, #3D3600 100%);
+    --gradient-hero: linear-gradient(135deg, #020617 0%, #0F172A 50%, #1E1B4B 100%);
     --gradient-card: linear-gradient(145deg, var(--color-100) 0%, var(--color-200) 100%);
-    --gradient-glass: linear-gradient(135deg, rgba(42,37,16,0.9) 0%, rgba(42,37,16,0.5) 100%);
+    --gradient-glass: linear-gradient(135deg, rgba(15,23,42,0.9) 0%, rgba(15,23,42,0.5) 100%);
   }
 }
 
 /* Force light mode via class */
 [data-theme="light"] {
-  --color-primary: #D4A800;
-  --color-primary-light: #E8C000;
-  --color-primary-dark: #B89000;
-  --color-primary-soft: #FFFBE6;
-  --color-primary-glow: rgba(212, 168, 0, 0.35);
+  --color-primary: #4F46E5;
+  --color-primary-light: #6366F1;
+  --color-primary-dark: #4338CA;
+  --color-primary-soft: #EEF2FF;
+  --color-primary-glow: rgba(79, 70, 229, 0.35);
   --color-white: #FFFFFF;
-  --color-50: #FFFEF7;
-  --color-100: #FFFDF0;
-  --color-200: #FFF9E0;
-  --color-300: #FFF5C0;
-  --color-400: #FFE080;
-  --color-500: #E0C060;
-  --color-600: #C0A040;
-  --color-700: #A08030;
-  --color-800: #806020;
-  --color-900: #604818;
-  --color-950: #403010;
+  --color-50: #F8FAFC;
+  --color-100: #F1F5F9;
+  --color-200: #E2E8F0;
+  --color-300: #CBD5E1;
+  --color-400: #94A3B8;
+  --color-500: #64748B;
+  --color-600: #475569;
+  --color-700: #334155;
+  --color-800: #1E293B;
+  --color-900: #0F172A;
+  --color-950: #020617;
 
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
@@ -716,6 +716,7 @@ input, textarea, select {
 .grid {
   display: grid;
   gap: var(--space-6);
+  align-items: start; /* Prevent cards from stretching to match tallest */
 }
 
 .grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -739,6 +740,11 @@ input, textarea, select {
   .grid--4,
   .grid--5 { grid-template-columns: 1fr; }
 }
+
+/* Grid alignment modifiers */
+.grid--stretch { align-items: stretch; }
+.grid--center { align-items: center; }
+.grid--end { align-items: end; }
 
 /* Flex Utilities */
 .flex { display: flex; }
@@ -980,9 +986,9 @@ input, textarea, select {
 :root[data-theme="dark"] .hero::before,
 :root:not([data-theme="light"]) .hero::before {
   background-image: 
-    radial-gradient(ellipse at 20% 20%, rgba(255, 214, 0, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 80%, rgba(255, 196, 0, 0.1) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 50%, rgba(255, 179, 0, 0.1) 0%, transparent 60%);
+    radial-gradient(ellipse at 20% 20%, rgba(129, 140, 248, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(45, 212, 191, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(52, 211, 153, 0.1) 0%, transparent 60%);
 }
 
 .hero__bg {
@@ -995,7 +1001,7 @@ input, textarea, select {
 .hero__particles {
   position: absolute;
   inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='1' fill='%23D4A800' opacity='0.1'/%3E%3Ccircle cx='90' cy='90' r='1' fill='%23E8C000' opacity='0.1'/%3E%3Ccircle cx='50' cy='30' r='0.5' fill='%23F0A500' opacity='0.1'/%3E%3Ccircle cx='30' cy='70' r='0.5' fill='%23E8A000' opacity='0.1'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='1' fill='%234F46E5' opacity='0.1'/%3E%3Ccircle cx='90' cy='90' r='1' fill='%2310B981' opacity='0.1'/%3E%3Ccircle cx='50' cy='30' r='0.5' fill='%2314B8A6' opacity='0.1'/%3E%3Ccircle cx='30' cy='70' r='0.5' fill='%236366F1' opacity='0.1'/%3E%3C/svg%3E");
   background-size: 200px 200px;
   animation: particlesFloat 60s linear infinite;
 }
